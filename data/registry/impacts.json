@@ -1,5 +1,90 @@
 {
   "schema_version": "1.0.0",
   "record_type": "impact",
-  "records": []
+  "records": [
+    {
+      "id": "impact-compute-stack",
+      "title": "Potential broadening of UAE compute capacity and service layers",
+      "type": "hypothesis",
+      "related_signal_ids": [
+        "stargate-uae",
+        "mubadala-together-ai"
+      ],
+      "radars": [
+        "infrastructure-compute",
+        "capital-investment-partnerships"
+      ],
+      "assessment": "Large-scale compute ambitions and the Mubadala–Together AI exploration may represent complementary layers of infrastructure. Actual delivered capacity, utilisation, energy constraints and customer access remain to be verified.",
+      "status": "monitor",
+      "indicators": [
+        "Commissioning and operational capacity disclosures",
+        "Power and cooling availability",
+        "Customer access and utilisation evidence",
+        "Independent operational confirmation"
+      ]
+    },
+    {
+      "id": "impact-agentic-public-sector",
+      "title": "Potential transition toward delegated government workflows",
+      "type": "hypothesis",
+      "related_signal_ids": [
+        "ministerial-ai-council-2026",
+        "fedai-cohort"
+      ],
+      "radars": [
+        "government-strategy-policy",
+        "platforms-agentic-systems",
+        "industry-adoption-transformation"
+      ],
+      "assessment": "The federal target and FedAI announcement indicate policy intent and platform formation. They do not establish production deployment, autonomy levels, safeguards or service outcomes.",
+      "status": "monitor",
+      "indicators": [
+        "Named production deployments",
+        "Human oversight and accountability rules",
+        "Service outcome reporting",
+        "Audit and incident disclosures"
+      ]
+    },
+    {
+      "id": "impact-local-model-capability",
+      "title": "Potential expansion of UAE-developed model capabilities",
+      "type": "hypothesis",
+      "related_signal_ids": [
+        "falcon-perception"
+      ],
+      "radars": [
+        "models-research-innovation",
+        "industry-adoption-transformation"
+      ],
+      "assessment": "Falcon Perception is evidence of local multimodal model development; broader significance depends on independent evaluation, access, adoption and integration.",
+      "status": "monitor",
+      "indicators": [
+        "Technical documentation and independent benchmarks",
+        "API or model-weight availability",
+        "External adoption evidence",
+        "Research and product follow-on"
+      ]
+    },
+    {
+      "id": "impact-skills-diffusion",
+      "title": "Potential diffusion of AI capability beyond specialist roles",
+      "type": "hypothesis",
+      "related_signal_ids": [
+        "teacher-ai-upskilling",
+        "uae-ai-program-2026"
+      ],
+      "radars": [
+        "talent-workforce-education",
+        "industry-adoption-transformation"
+      ],
+      "assessment": "Training programmes indicate an effort to broaden AI literacy. Participation, skill gains and changed workplace practice are not established by launch announcements.",
+      "status": "monitor",
+      "indicators": [
+        "Enrolment and completion figures",
+        "Skills assessment",
+        "Workplace and classroom practice changes",
+        "Employer demand data"
+      ]
+    }
+  ]
 }
