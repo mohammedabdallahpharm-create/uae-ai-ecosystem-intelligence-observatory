@@ -1,5 +1,188 @@
 {
   "schema_version": "1.0.0",
   "record_type": "relationship",
-  "records": []
+  "records": [
+    {
+      "id": "rel-001",
+      "source_entity_id": "g42",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "builder",
+      "evidence_note": "Abu Dhabi Media Office identifies G42 as builder of the Stargate UAE cluster.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-002",
+      "source_entity_id": "openai",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "partner_and_operator",
+      "evidence_note": "OpenAI describes the partnership and its role in the Stargate UAE cluster.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-003",
+      "source_entity_id": "oracle",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "partner_and_operator",
+      "evidence_note": "Named Stargate UAE partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-004",
+      "source_entity_id": "nvidia",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "technology_partner",
+      "evidence_note": "Named Stargate UAE partner supplying compute systems.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-005",
+      "source_entity_id": "cisco",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "technology_partner",
+      "evidence_note": "Named Stargate UAE security and connectivity partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-006",
+      "source_entity_id": "softbank",
+      "target_record_id": "stargate-uae",
+      "relationship_type": "partner",
+      "evidence_note": "Named Stargate UAE alliance partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ]
+    },
+    {
+      "id": "rel-007",
+      "source_entity_id": "atrc",
+      "target_record_id": "tii",
+      "relationship_type": "institutional_affiliation",
+      "evidence_note": "TII described as the applied research arm of ATRC.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/"
+        }
+      ]
+    },
+    {
+      "id": "rel-008",
+      "source_entity_id": "tii",
+      "target_record_id": "falcon-perception",
+      "relationship_type": "announced_model",
+      "evidence_note": "TII announced Falcon Perception.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/"
+        }
+      ]
+    },
+    {
+      "id": "rel-009",
+      "source_entity_id": "mbzuai",
+      "target_record_id": "ibm",
+      "relationship_type": "research_centre_collaboration",
+      "evidence_note": "MBZUAI identifies the IBM-MBZUAI Center of Excellence.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/research/our-institutes-centers"
+        }
+      ]
+    },
+    {
+      "id": "rel-010",
+      "source_entity_id": "mubadala",
+      "target_record_id": "together-ai",
+      "relationship_type": "strategic_partnership_announced",
+      "evidence_note": "Partnership to explore AI infrastructure and ecosystem opportunities.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae"
+        }
+      ]
+    },
+    {
+      "id": "rel-011",
+      "source_entity_id": "uae-moe",
+      "target_record_id": "hbmsu",
+      "relationship_type": "programme_partnership",
+      "evidence_note": "Joint teacher AI upskilling programme.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-HBMSU-launch-the-National-AI-Upskilling-Programme-for-Teachers.aspx"
+        }
+      ]
+    },
+    {
+      "id": "rel-012",
+      "source_entity_id": "uae-ai-office",
+      "target_record_id": "national-ai-strategy-2031",
+      "relationship_type": "strategy_hosted_by",
+      "evidence_note": "AI Office hosts the national strategy page.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/strategy/"
+        }
+      ]
+    },
+    {
+      "id": "rel-013",
+      "source_entity_id": "mgx",
+      "target_record_id": "microsoft",
+      "relationship_type": "AIP_founder",
+      "evidence_note": "MGX portfolio page names Microsoft among AIP founders.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mgx.ae/our-portfolio"
+        }
+      ]
+    },
+    {
+      "id": "rel-014",
+      "source_entity_id": "mgx",
+      "target_record_id": "nvidia",
+      "relationship_type": "AIP_founder",
+      "evidence_note": "MGX portfolio page names NVIDIA among AIP founders.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mgx.ae/our-portfolio"
+        }
+      ]
+    }
+  ]
 }
