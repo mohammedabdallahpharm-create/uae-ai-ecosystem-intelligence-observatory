@@ -1,5 +1,563 @@
 {
   "schema_version": "1.0.0",
   "record_type": "entity",
-  "records": []
+  "records": [
+    {
+      "id": "uae-ai-office",
+      "name": "UAE Artificial Intelligence Office",
+      "type": "government_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "National AI strategy and AI capability programmes.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/strategy/"
+        },
+        {
+          "url": "https://ai.gov.ae/ai-program/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "uae-ai-data-authority",
+      "name": "Artificial Intelligence and Data Authority (AIDA)",
+      "type": "government_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Federal body announced to unify public data, AI and digital-government capabilities.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "ministerial-ai-council",
+      "name": "Ministerial Council for Artificial Intelligence and Development",
+      "type": "government_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Ministerial council with AI and development remit.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-renames-ministerial-development-council-as-ministerial-council-for-artificial-intelligence-and-development-chaired-by-mansour-bin-zayed"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "g42",
+      "name": "G42",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named builder of Stargate UAE cluster and partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        },
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "core42",
+      "name": "Core42",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "platforms-agentic-systems",
+      "description": "Stargate UAE partner; announced UAE infrastructure and AI access initiative.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-stargate-uae/"
+        },
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Stargate UAE and FedAI partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        },
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Stargate UAE compute technology partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "cisco",
+      "name": "Cisco",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Stargate UAE connectivity and security partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "softbank",
+      "name": "SoftBank Group",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "capital-investment-partnerships",
+      "description": "Named partner in Stargate UAE alliance.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "platforms-agentic-systems",
+      "description": "FedAI partner; named AIP founding participant in MGX portfolio.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        },
+        {
+          "url": "https://www.mgx.ae/our-portfolio"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "models-research-innovation",
+      "description": "FedAI partner and MBZUAI research centre collaborator.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        },
+        {
+          "url": "https://mbzuai.ac.ae/research/our-institutes-centers"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "platforms-agentic-systems",
+      "description": "Named FedAI first-cohort partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "aws",
+      "name": "Amazon Web Services",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named FedAI first-cohort partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / UAE-linked"
+      },
+      "primary_radar": "models-research-innovation",
+      "description": "Named FedAI first-cohort partner.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "tii",
+      "name": "Technology Innovation Institute (TII)",
+      "type": "research_institute",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "models-research-innovation",
+      "description": "ATRC applied research arm; announced Falcon Perception.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "atrc",
+      "name": "Advanced Technology Research Council (ATRC)",
+      "type": "research_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "models-research-innovation",
+      "description": "Institution identified as TII's parent research council.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "mbzuai",
+      "name": "Mohamed bin Zayed University of Artificial Intelligence",
+      "type": "university",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "models-research-innovation",
+      "description": "AI university with Institute of Foundation Models and IBM-MBZUAI centre.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://mbzuai.ac.ae/research/our-institutes-centers"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "mgx",
+      "name": "MGX",
+      "type": "investment_platform",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "capital-investment-partnerships",
+      "description": "AI investment platform investing across infrastructure, semiconductors and AI technology.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mgx.ae/our-portfolio"
+        },
+        {
+          "url": "https://www.mgx.ae/investment-strategy"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "mubadala",
+      "name": "Mubadala Investment Company",
+      "type": "sovereign_investor",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "capital-investment-partnerships",
+      "description": "Announced partnership with Together AI to explore UAE infrastructure opportunities.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "together-ai",
+      "name": "Together AI",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "International / Abu Dhabi presence announced"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Announced Abu Dhabi presence and UAE compute/open-model opportunity exploration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "uae-moe",
+      "name": "UAE Ministry of Education",
+      "type": "government_ministry",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "talent-workforce-education",
+      "description": "Launched AI upskilling programme for teachers with HBMSU.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-HBMSU-launch-the-National-AI-Upskilling-Programme-for-Teachers.aspx"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "hbmsu",
+      "name": "Hamdan Bin Mohammed Smart University",
+      "type": "university",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Dubai"
+      },
+      "primary_radar": "talent-workforce-education",
+      "description": "Partner in National AI Upskilling Programme for Teachers.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-HBMSU-launch-the-National-AI-Upskilling-Programme-for-Teachers.aspx"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "fedai",
+      "name": "National Agentic AI Technology Ecosystem (FedAI)",
+      "type": "national_programme",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "platforms-agentic-systems",
+      "description": "Unified national platform announced for federal Agentic AI development and adoption.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "eand",
+      "name": "e&",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "UAE"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "du",
+      "name": "du",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "UAE"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "moro-hub",
+      "name": "Moro Hub",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Dubai"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "presight",
+      "name": "Presight",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "industry-adoption-transformation",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "platforms-agentic-systems",
+      "description": "Named partner in first FedAI cohort.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "notes": "Source supports the specific description; no broader role inferred."
+    },
+    {
+      "id": "khazna",
+      "name": "Khazna Data Centers",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "UAE"
+      },
+      "primary_radar": "infrastructure-compute",
+      "description": "Potentially relevant data-centre operator; retained as under-review pending a direct source in this baseline.",
+      "evidence_status": "under_review",
+      "sources": [],
+      "notes": "Candidate record awaiting direct primary-source validation."
+    }
+  ]
 }
