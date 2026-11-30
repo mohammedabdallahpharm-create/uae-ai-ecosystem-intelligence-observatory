@@ -1,5 +1,171 @@
 {
   "schema_version": "1.0.0",
   "record_type": "signal",
-  "records": []
+  "records": [
+    {
+      "id": "national-ai-strategy-2031",
+      "title": "UAE National Strategy for Artificial Intelligence 2031",
+      "event_date": "2018-02-01",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "government-strategy-policy",
+      "summary": "Strategy sets objectives spanning ecosystem development, sector adoption, talent, research, infrastructure and governance.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/strategy/"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "ministerial-ai-council-2026",
+      "title": "Ministerial Council for Artificial Intelligence and Development announced",
+      "event_date": "2026-04-28",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "government-strategy-policy",
+      "summary": "Cabinet announced the council and an ambition to shift 50% of government work sectors, services and operations within two years to Agentic AI. Target is not achieved outcome evidence.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-renames-ministerial-development-council-as-ministerial-council-for-artificial-intelligence-and-development-chaired-by-mansour-bin-zayed"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "aida-establishment",
+      "title": "Artificial Intelligence and Data Authority establishment approved",
+      "event_date": "2026-06-14",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "government-strategy-policy",
+      "summary": "Cabinet approved AIDA as the national body responsible for data, AI and digital government.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "stargate-uae",
+      "title": "Stargate UAE announced",
+      "event_date": "2025-05-22",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "infrastructure-compute",
+      "summary": "Announced 1GW cluster within UAE-US AI Campus; source said first 200MW expected to go live in 2026. Current commissioning not established here.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/"
+        },
+        {
+          "url": "https://openai.com/index/introducing-stargate-uae/"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "falcon-perception",
+      "title": "TII announces Falcon Perception",
+      "event_date": "2026-05-14",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "models-research-innovation",
+      "summary": "TII announced a multimodal AI model as part of local model and research capability.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "teacher-ai-upskilling",
+      "title": "National AI Upskilling Programme for Teachers launched",
+      "event_date": "2026-05-20",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "talent-workforce-education",
+      "summary": "Ministry of Education and HBMSU announced a nationwide programme for teachers.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-HBMSU-launch-the-National-AI-Upskilling-Programme-for-Teachers.aspx"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "mubadala-together-ai",
+      "title": "Mubadala and Together AI announce UAE opportunity exploration",
+      "event_date": "2026-09-29",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "capital-investment-partnerships",
+      "summary": "Partnership to explore UAE AI infrastructure and ecosystem opportunities; Together AI announced planned Abu Dhabi presence.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "fedai-cohort",
+      "title": "First cohort of FedAI partners announced",
+      "event_date": "2026-11-27",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "platforms-agentic-systems",
+      "summary": "Government announced partners in a unified platform intended to support federal Agentic AI development and operation.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    },
+    {
+      "id": "uae-ai-program-2026",
+      "title": "Seventh edition of UAE Artificial Intelligence Program",
+      "event_date": "2026-09-01",
+      "geography": [
+        "United Arab Emirates"
+      ],
+      "primary_radar": "talent-workforce-education",
+      "summary": "AI Office page identifies a September 2026 edition and describes training for government officials, private-sector employees and UAE residents.",
+      "evidence_status": "verified",
+      "signal_type": "official_announcement_or_programme",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/ai-program/"
+        }
+      ],
+      "validation_note": "Records the source's stated announcement or programme only; not proof of implementation or outcomes."
+    }
+  ]
 }
