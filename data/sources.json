@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "accessed_on": "2026-11-30",
+  "sources": [
+    {
+      "id": "strategy",
+      "url": "https://ai.gov.ae/strategy/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "authority",
+      "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "council",
+      "url": "https://uaecabinet.ae/en/news/mohammed-bin-rashid-renames-ministerial-development-council-as-ministerial-council-for-artificial-intelligence-and-development-chaired-by-mansour-bin-zayed",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "fedai",
+      "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "stargate",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "openai",
+      "url": "https://openai.com/index/introducing-stargate-uae/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "falcon",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "mbzuai",
+      "url": "https://mbzuai.ac.ae/research/our-institutes-centers",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "mgx",
+      "url": "https://www.mgx.ae/our-portfolio",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "mgxStrategy",
+      "url": "https://www.mgx.ae/investment-strategy",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "together",
+      "url": "https://www.mubadala.com/en/news/mubadala-and-together-ai-partner-to-explore-ai-infrastructure-opportunities-in-the-uae",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "program",
+      "url": "https://ai.gov.ae/ai-program/",
+      "source_type": "official_or_institutional"
+    },
+    {
+      "id": "teachers",
+      "url": "https://moe.gov.ae/en/mediacenter/news/Pages/MOE-and-HBMSU-launch-the-National-AI-Upskilling-Programme-for-Teachers.aspx",
+      "source_type": "official_or_institutional"
+    }
+  ]
+}
