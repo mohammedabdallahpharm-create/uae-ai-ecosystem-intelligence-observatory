@@ -57,9 +57,9 @@ Federal Law No. 2 of 2019 establishes a legal framework for ICT use in health fi
 
 ### 7. AI and agentic systems
 
-MoHAP announced a national smart-health and AI policy direction and an AI agent in November 2026. A physician-assistant capability integrated with Malaffi was also reported in November 2026.
+MoHAP's 26 November 2026 announcement confirms the launch of the National Policy for the Promotion of Smart Health Services and Artificial Intelligence in the Health Sector, and the introduction of an AI agent in an employee-facing demonstration. MoHAP stated a two-year ambition to deploy agentic AI across 50% of targeted processes, tasks, procedures and services, while retaining human guidance, oversight and decision-making. This is a target, not a measured deployment rate. Separately, WAM reported on 10 November 2026 that an AI-powered physician assistant had been integrated into Malaffi and made available to all physicians in Abu Dhabi. The report identifies M42's Ossi platform, UAE-hosted Microsoft Azure infrastructure, approved access permissions and patient-data protection requirements; physicians retain clinical assessment and decision-making responsibility.
 
-**Interpretation:** These are material signals of movement from general AI capability toward healthcare-specific deployment. The exact production scope, evaluation, user coverage, autonomy and outcomes still require validation. An assistant that retrieves or summarises information is not automatically an agent capable of executing an end-to-end workflow.
+**Interpretation:** These are material signals of movement from general AI capability toward healthcare-specific deployment. The Malaffi assistant is an operational clinical AI capability, but its reported role is retrieval, summarisation and question answering — not autonomous clinical decision-making or end-to-end agentic execution. Usage and feedback are to be evaluated; independent outcome evidence is not yet established. MoHAP's employee-facing AI agent and national target should not be conflated with production clinical or insurance workflow autonomy.
 
 ## The six-layer reference architecture
 
@@ -114,3 +114,9 @@ This is a conceptual architecture for investigation, not a claim that the UAE cu
 The UAE has many of the foundational components required for an integrated, intelligent and eventually agentic healthcare and health-insurance ecosystem. The decisive challenge is not simply acquiring more AI or infrastructure. It is establishing trusted, standards-based and resilient connections between clinical information, insurance transactions, financial settlement, identity, governance and AI execution.
 
 **The transformation to investigate is the movement from disconnected institutional workflows toward an intelligent, coordinated healthcare economy.**
+
+
+## Selected primary evidence for the AI transition
+
+- MoHAP, 26 November 2026: [MoHAP launches new initiatives to advance healthcare services through innovation and agentic AI](https://mohap.gov.ae/en/w/mohap-launches-new-initiatives-to-advance-healthcare-services-through-innovation-and-agentic-ai).
+- Emirates News Agency (WAM), 10 November 2026: [Department of Health – Abu Dhabi integrates AI physician assistant into Malaffi](https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician).
