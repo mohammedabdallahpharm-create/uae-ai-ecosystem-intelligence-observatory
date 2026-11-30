@@ -4,16 +4,16 @@ An evidence-led observatory tracking how the UAE's artificial intelligence ecosy
 
 > We do not simply track who is building AI in the UAE. We investigate how the ecosystem is evolving, interacting, and reshaping what comes next.
 
-## What this observatory examines
+## Interactive observatory
 
-- **Ecosystem structure:** entities, capabilities, infrastructure, and institutional roles.
-- **Signals:** dated, source-backed developments that may indicate change.
-- **Relationships:** documented links between entities, initiatives, sectors, and signals.
-- **Implications:** evidence-informed analysis of potential economic, industry, workforce, and opportunity impacts.
+The application provides:
+- **Ecosystem map:** interactive entity and signal nodes, with documented relationships and evidence detail panels.
+- **Signal registry:** dated developments with source links and validation notes.
+- **Seven research radars:** browse the ecosystem through the seven research lenses.
+- **Cross-Radar Intelligence:** impact hypotheses linked to signals, clearly distinguished from established facts.
+- **English / Arabic interface:** language toggle with RTL layout.
 
-The UAE is the primary geographic scope, covering all seven emirates. International entities and developments are included when a documented connection to the UAE ecosystem exists.
-
-## Intelligence architecture
+## Research architecture
 
 Seven research radars organize the evidence:
 
@@ -29,44 +29,30 @@ Cross-Radar Intelligence connects records across these lenses. It is an analytic
 
 ## Evidence discipline
 
-Every factual record should be traceable to a source. We distinguish:
+Every factual record should be traceable to a source. We distinguish verified evidence from analysis and hypotheses. An announcement or stated target is not treated as proof of implementation, operational capacity, adoption, or outcomes.
 
-- **Verified:** directly supported by a cited primary or credible source.
-- **Corroborated:** supported by multiple independent sources.
-- **Under review:** a candidate that has not passed validation.
-- **Analysis:** an interpretation or hypothesis, never presented as an established fact.
+## Current baseline (v0.1)
 
-No entity, relationship, signal, or impact is promoted into the canonical registry without an evidence trail and review.
+- 30 entities
+- 9 dated signals
+- 14 documented relationships
+- 4 impact hypotheses under monitoring
+
+The baseline is a first research cut, not a complete census of the UAE AI ecosystem. Known gaps include operational commissioning evidence, production adoption, procurement, partner-role detail, and geographic coverage across all emirates.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+npm run build
+```
 
 ## Repository structure
 
-```
-data/
-  radars.json
-  registry/
-    entities.json
-    signals.json
-    relationships.json
-    impacts.json
-docs/
-  research-methodology.md
-```
+- `src/App.tsx` — interactive observatory interface
+- `src/data/` — application data copied from the canonical research registries
+- `data/registry/` — canonical entity, signal, relationship and impact records
+- `docs/` — methodology and research notes
 
-## Current status
-
-**Foundation initialized — baseline research not yet populated.**
-
-The registries intentionally start empty. This avoids presenting unverified names, partnerships, announcements, or inferred relationships as established ecosystem facts.
-
-## Research cycle
-
-1. Detect an external signal.
-2. Document the signal and its source evidence.
-3. Validate entities and relationships.
-4. Connect evidence across radars.
-5. Assess possible impacts and opportunities.
-6. Monitor for confirmation, change, or contradiction.
-
-## Guiding principle
-
-We do not predict the future. We document the signals and relationships from which it may emerge.
+The canonical research records remain in `data/`. The application copies under `src/data/` are the build-time interface data source and should be refreshed when the registries change.
