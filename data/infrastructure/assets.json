@@ -1,0 +1,535 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "infrastructure_asset",
+  "assessment_date": "2026-11-30",
+  "status_vocabulary": [
+    "announced",
+    "in_development",
+    "pilot",
+    "operational",
+    "regulatory_framework",
+    "under_review",
+    "retired"
+  ],
+  "confidence_vocabulary": [
+    "high",
+    "medium",
+    "low"
+  ],
+  "records": [
+    {
+      "id": "riayati-numr",
+      "name": "Riayati — National Unified Medical Record",
+      "layer_id": "health-data-interoperability",
+      "asset_type": "national_health_information_exchange",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "mohap"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "UAE-wide with documented integrations; coverage and access vary"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "national unified medical record",
+        "health information exchange",
+        "integration links with Malaffi and NABIDH",
+        "ICP integration stated by MoHAP"
+      ],
+      "standards": [
+        "FHIR interface documented for selected use cases"
+      ],
+      "integration_ids": [
+        "malaffi",
+        "nabidh"
+      ],
+      "source_ids": [
+        "mohap-riayati-numr"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Do not infer universal access to all clinical data types or identical implementation across all emirates."
+    },
+    {
+      "id": "malaffi",
+      "name": "Malaffi",
+      "layer_id": "health-data-interoperability",
+      "asset_type": "emirate_health_information_exchange",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "health information exchange",
+        "clinical information retrieval",
+        "connected-facility data exchange"
+      ],
+      "integration_ids": [
+        "riayati-numr",
+        "nabidh"
+      ],
+      "source_ids": [
+        "doh-malaffi"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Malaffi is an HIE; its existence does not establish claims adjudication or financial settlement capability."
+    },
+    {
+      "id": "nabidh",
+      "name": "NABIDH",
+      "layer_id": "health-data-interoperability",
+      "asset_type": "emirate_health_information_exchange",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "dha"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "Dubai"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "health information exchange",
+        "interoperability and data exchange standards"
+      ],
+      "standards": [
+        "HL7 v2",
+        "FHIR",
+        "IHE support for relevant use cases"
+      ],
+      "integration_ids": [
+        "riayati-numr",
+        "malaffi"
+      ],
+      "source_ids": [
+        "dha-nabidh-standards"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Standards support does not by itself prove full semantic or operational interoperability for every participant."
+    },
+    {
+      "id": "abu-dhabi-hie-standards",
+      "name": "Abu Dhabi Health Information Exchange Standards",
+      "layer_id": "health-data-interoperability",
+      "asset_type": "regulatory_data_standard",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "standardised codes, units and classifications",
+        "minimum data set requirements for EMRs and reference laboratory information systems"
+      ],
+      "standards": [
+        "DoH HIE standards"
+      ],
+      "integration_ids": [
+        "malaffi"
+      ],
+      "source_ids": [
+        "doh-hie-standards"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Standard publication and mandate are evidenced; conformance rates across all facilities are not established here."
+    },
+    {
+      "id": "riayati-eclaims",
+      "name": "Riayati e-Claims Post Office",
+      "layer_id": "health-insurance-transactions",
+      "asset_type": "provider_payer_transaction_exchange",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "mohap"
+      ],
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Northern Emirates"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "eligibility checks",
+        "prior authorisation",
+        "claim submission",
+        "payer responses",
+        "e-prescription exchange"
+      ],
+      "standards": [
+        "standardised code sets and transaction schemas"
+      ],
+      "integration_ids": [
+        "riayati-numr"
+      ],
+      "source_ids": [
+        "mohap-eclaims"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Published historical metrics on the MoHAP page should not be presented as current 2026 metrics. Transaction exchange does not necessarily mean automated adjudication or settlement."
+    },
+    {
+      "id": "shafafiya",
+      "name": "Shafafiya",
+      "layer_id": "health-insurance-transactions",
+      "asset_type": "health_data_and_claim_reporting_channel",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "specified self-pay and non-insurance e-claims reporting"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "doh-shafafiya-circular-109-2025"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "The cited circular supports specified reporting requirements only. Do not describe Shafafiya as a complete insurer adjudication or payment-settlement platform."
+    },
+    {
+      "id": "aani",
+      "name": "Aani",
+      "layer_id": "payments-financial-markets",
+      "asset_type": "instant_payment_platform",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "cbuae"
+      ],
+      "sector_scope": [
+        "financial_services"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "24/7 instant payments through participating licensed financial institutions and PSPs"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "aep-aani"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "No direct integration with medical claims reimbursement or provider-payer settlement is evidenced in this registry."
+    },
+    {
+      "id": "uaefts",
+      "name": "UAE Funds Transfer System (UAEFTS)",
+      "layer_id": "payments-financial-markets",
+      "asset_type": "real_time_gross_settlement_system",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "cbuae"
+      ],
+      "sector_scope": [
+        "financial_services"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "real-time gross settlement for bank and financial-institution transfers"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "cbuae-payments"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "National financial infrastructure; a direct health-insurance workflow integration has not been established by the cited source."
+    },
+    {
+      "id": "open-finance-framework",
+      "name": "UAE Open Finance Framework",
+      "layer_id": "payments-financial-markets",
+      "asset_type": "regulated_api_and_trust_framework",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "cbuae"
+      ],
+      "sector_scope": [
+        "financial_services"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "regulatory_framework",
+      "capabilities": [
+        "consent-based data sharing",
+        "API Hub",
+        "Trust Framework",
+        "transaction initiation framework"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "cbuae-open-finance"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Open Insurance is an emerging area under exploration; this record is not evidence of operational Open Finance integration into health insurance."
+    },
+    {
+      "id": "uae-pass",
+      "name": "UAE PASS",
+      "layer_id": "digital-identity-trust",
+      "asset_type": "national_digital_identity",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "tdra"
+      ],
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "digital identity",
+        "authentication",
+        "digital signatures"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "tdra-uaepass"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Do not infer UAE PASS integration in all patient, provider, payer or claims workflows without workflow-specific evidence."
+    },
+    {
+      "id": "aamen-adhics",
+      "name": "AAMEN / ADHICS V2",
+      "layer_id": "cybersecurity-privacy-governance",
+      "asset_type": "healthcare_cybersecurity_governance_programme",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "healthcare information security programme",
+        "ADHICS V2 controls",
+        "compliance assessment context",
+        "healthcare cyber incident coordination"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "doh-aamen"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Programme scope and applicability should be checked against current DoH instruments for each organisation."
+    },
+    {
+      "id": "health-cloud-resilience-191-2026",
+      "name": "DoH Circular 191/2026 — Healthcare Cloud and Backup Requirements",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "regulatory_resilience_requirement",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "multi-cloud requirements for in-scope systems",
+        "on-site physical backup requirements",
+        "resilience and data/service continuity controls"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "doh-circular-191-2026"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "This is a regulatory requirement, not a cloud product or proof that any named provider has achieved compliance."
+    },
+    {
+      "id": "core42-sovereign-ai-cloud-mou",
+      "name": "Core42 / Cyber Security Council Sovereign AI Cloud MoU",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "sovereign_ai_cloud_initiative",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "uae-cyber-security-council"
+      ],
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "announced collaboration to advance sovereign AI cloud"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "core42-csc-sovereign-cloud"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Announcement evidence only; commissioning, capacity, customer workloads and service availability remain to be verified."
+    },
+    {
+      "id": "eand-core42-sovereign-ai-compute",
+      "name": "e& UAE / Core42 Sovereign AI Compute Initiative",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "sovereign_ai_compute_initiative",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [],
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "announced in-country sovereign AI compute infrastructure"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "eand-core42-ai-compute"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Announcement does not prove commissioned capacity, utilisation, healthcare workload adoption or service-level performance."
+    },
+    {
+      "id": "federal-health-data-law",
+      "name": "Federal Law No. 2 of 2019 — ICT in Health Fields",
+      "layer_id": "cybersecurity-privacy-governance",
+      "asset_type": "federal_health_data_legal_framework",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "mohap"
+      ],
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "legal controls for ICT use in health fields",
+        "health information handling, storage and processing controls"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "uae-health-ict-law"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "high",
+      "notes": "Specific implementing decisions, approvals and applicability should be assessed for each data flow and entity."
+    },
+    {
+      "id": "mohap-agentic-health-policy-2026",
+      "name": "National Smart Health Services and AI Policy — 2026 announcement",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "national_policy_and_agentic_ai_announcement",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "mohap"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "announced national policy direction",
+        "announced AI agent and agentic AI ambition for targeted processes"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "mohap-agentic-health-policy"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "medium",
+      "notes": "Policy text, target denominator, deployment scope, process-level maturity and measured outcomes require primary-document validation. Do not treat ambition as production deployment."
+    },
+    {
+      "id": "malaffi-ai-physician-assistant",
+      "name": "Malaffi AI-Powered Physician Assistant",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "clinical_ai_assistant",
+      "operator_entity_id": null,
+      "regulator_entity_ids": [
+        "doh-abu-dhabi"
+      ],
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "under_review",
+      "capabilities": [
+        "reported AI-assisted retrieval and summarisation of patient information"
+      ],
+      "integration_ids": [
+        "malaffi"
+      ],
+      "source_ids": [
+        "wam-malaffi-ai-assistant"
+      ],
+      "last_verified_at": "2026-11-30",
+      "confidence": "medium",
+      "notes": "Reported integration announcement is not sufficient to classify deployment as production at scale. Confirm rollout status, eligible users, clinical evaluation, human oversight and operational outcomes."
+    }
+  ]
+}
