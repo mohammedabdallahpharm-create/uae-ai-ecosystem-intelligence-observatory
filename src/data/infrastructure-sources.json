@@ -141,21 +141,21 @@
     },
     {
       "id": "mohap-agentic-health-policy",
-      "url": "https://mohap.gov.ae/",
+      "url": "https://mohap.gov.ae/en/w/mohap-launches-new-initiatives-to-advance-healthcare-services-through-innovation-and-agentic-ai",
       "publisher": "UAE Ministry of Health and Prevention",
-      "title": "National Policy for the Promotion of Smart Health Services and Artificial Intelligence in the Health Sector — announcement",
+      "title": "MoHAP launches new initiatives to advance healthcare services through innovation and agentic AI",
       "source_type": "official_government",
-      "supports": "Policy announcement and agentic AI ambition reported on 26 November 2026; precise policy text and implementation details require document-level capture.",
+      "supports": "Official 26 November 2026 announcement of the National Policy for the Promotion of Smart Health Services and AI in the Health Sector, introduction of an AI agent, and stated two-year target for agentic AI across targeted processes.",
       "publication_date": "2026-11-26",
       "accessed_on": "2026-11-30"
     },
     {
       "id": "wam-malaffi-ai-assistant",
-      "url": "https://www.wam.ae/",
+      "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician",
       "publisher": "Emirates News Agency",
-      "title": "AI-powered physician assistant integrated into Malaffi — announcement",
+      "title": "Department of Health – Abu Dhabi integrates AI physician assistant into Malaffi",
       "source_type": "official_news_agency",
-      "supports": "Reported AI physician-assistant integration announcement on 10 November 2026; production scope and outcomes require validation.",
+      "supports": "WAM reports integration into Malaffi and availability to all physicians in Abu Dhabi; identifies Ossi, M42, ADHDS, UAE-hosted Azure infrastructure, approved access controls and continuing evaluation.",
       "publication_date": "2026-11-10",
       "accessed_on": "2026-11-30"
     }
