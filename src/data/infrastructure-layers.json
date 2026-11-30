@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "infrastructure_layer",
+  "note": "Analytical lenses, not official UAE programme names. Infrastructure is cross-sector and is not an eighth research radar.",
+  "layers": [
+    {
+      "id": "health-data-interoperability",
+      "name": "Health Data & Interoperability",
+      "description": "Clinical records, health information exchanges, terminology, minimum datasets and interoperability standards.",
+      "questions": [
+        "Which data can be exchanged, by whom and for what purpose?",
+        "Which standards and minimum datasets are mandated?",
+        "Where is cross-emirate exchange demonstrated versus merely planned?"
+      ]
+    },
+    {
+      "id": "health-insurance-transactions",
+      "name": "Healthcare–Insurance Transaction Infrastructure",
+      "description": "Eligibility, benefits, prior authorisation, e-claims, payer responses, reconciliation and provider-payer exchange.",
+      "questions": [
+        "Which workflows are supported in production?",
+        "Which emirates and payer/provider participants are covered?",
+        "Where does transaction exchange end and adjudication or settlement begin?"
+      ]
+    },
+    {
+      "id": "payments-financial-markets",
+      "name": "Payments & Financial-Market Infrastructure",
+      "description": "Payment rails, account connectivity, payment initiation, settlement and financial reconciliation.",
+      "questions": [
+        "Which payment rails are operational?",
+        "Is there evidence of direct health-insurance or provider-settlement integration?",
+        "How are refunds, co-payments and reimbursements reconciled?"
+      ]
+    },
+    {
+      "id": "digital-identity-trust",
+      "name": "Digital Identity & Trust",
+      "description": "Patient, provider, facility and payer identity, authentication, consent, signatures and delegated authority.",
+      "questions": [
+        "Which actors and workflows use verified digital identity?",
+        "How are consent and delegated permissions represented?",
+        "Can an agent prove its authority to act?"
+      ]
+    },
+    {
+      "id": "cloud-compute-data",
+      "name": "Cloud, Compute & Data Infrastructure",
+      "description": "Cloud, sovereign compute, data centres, hosting, backup, disaster recovery and workload capacity.",
+      "questions": [
+        "Which capabilities are commissioned and operational?",
+        "What resilience and data-location requirements apply?",
+        "Which named healthcare workloads use which infrastructure?"
+      ]
+    },
+    {
+      "id": "cybersecurity-privacy-governance",
+      "name": "Cybersecurity, Privacy & Data Governance",
+      "description": "Health-data law, cybersecurity controls, privacy, auditability, data classification and incident response.",
+      "questions": [
+        "What legal basis and controls govern each data flow?",
+        "Are audit and incident controls independently evidenced?",
+        "What safeguards apply to AI and agentic actions?"
+      ]
+    },
+    {
+      "id": "connectivity-integration",
+      "name": "Connectivity & Integration",
+      "description": "Telecommunications, APIs, integration engines, exchange gateways and cross-organisational connectivity.",
+      "questions": [
+        "Which APIs and exchange standards are documented?",
+        "Is conformance and reliable production use demonstrated?",
+        "Where do semantic or operational integration gaps remain?"
+      ]
+    },
+    {
+      "id": "ai-agentic-systems",
+      "name": "AI & Agentic Systems Infrastructure",
+      "description": "AI models, inference platforms, orchestration, agent identity, tools, evaluation, human oversight and monitoring.",
+      "questions": [
+        "Is the use case announced, piloted or in production?",
+        "What actions can the system actually execute?",
+        "What are its human decision rights, evaluation results and audit controls?"
+      ]
+    }
+  ]
+}
