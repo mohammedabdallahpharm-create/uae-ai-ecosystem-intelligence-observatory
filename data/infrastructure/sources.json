@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "accessed_on": "2026-11-30",
+  "sources": [
+    {
+      "id": "mohap-riayati-numr",
+      "url": "https://mohap.gov.ae/en/riayati/about-numr",
+      "publisher": "UAE Ministry of Health and Prevention",
+      "title": "Riayati — National Unified Medical Record",
+      "source_type": "official_government",
+      "supports": "Riayati scope and stated connections with Malaffi, NABIDH and ICP; not universal access to every data type.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "doh-malaffi",
+      "url": "https://www.doh.gov.ae/en/featured/malaffi",
+      "publisher": "Abu Dhabi Department of Health",
+      "title": "Malaffi",
+      "source_type": "official_regulator",
+      "supports": "Abu Dhabi health information exchange, operator context and published facility connectivity.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "dha-nabidh-standards",
+      "url": "https://www.dha.gov.ae/uploads/102022/NABIDH%20Policies%20%26%20Standards%20-%20Interoperability%20and%20Data%20Exchange%20Standards2022100429.pdf",
+      "publisher": "Dubai Health Authority",
+      "title": "NABIDH Policies & Standards — Interoperability and Data Exchange Standards",
+      "source_type": "official_regulator",
+      "supports": "Interoperability and data exchange standards for NABIDH.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "doh-hie-standards",
+      "url": "https://www.doh.gov.ae/en/resources/HIE",
+      "publisher": "Abu Dhabi Department of Health",
+      "title": "Health Information Exchange resources",
+      "source_type": "official_regulator",
+      "supports": "Abu Dhabi HIE standards, code sets, units, classifications and minimum datasets.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "mohap-eclaims",
+      "url": "https://mohap.gov.ae/en/riayati/e-claims-post-office",
+      "publisher": "UAE Ministry of Health and Prevention",
+      "title": "Riayati e-Claims Post Office",
+      "source_type": "official_government",
+      "supports": "Provider-payer exchange functions including eligibility, prior authorisation, claim submission and payer responses.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "doh-shafafiya-circular-109-2025",
+      "url": "https://www.doh.gov.ae/-/media/C39AC34B9AB746038C756150EB9D14CE.ashx",
+      "publisher": "Abu Dhabi Department of Health",
+      "title": "Circular 109/2025 — Shafafiya reporting requirements",
+      "source_type": "official_regulator",
+      "supports": "Specified self-pay and non-insurance e-claims reporting through Shafafiya; does not establish full insurer adjudication or settlement.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "cbuae-payments",
+      "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/",
+      "publisher": "Central Bank of the UAE",
+      "title": "Payments and Settlements",
+      "source_type": "official_regulator",
+      "supports": "CBUAE payment systems and national payments infrastructure.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "aep-aani",
+      "url": "https://aep.ae/en/services/aani/",
+      "publisher": "Al Etihad Payments",
+      "title": "Aani instant payments",
+      "source_type": "official_operator",
+      "supports": "Aani operating model and instant-payment service description.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "cbuae-open-finance",
+      "url": "https://rulebook.centralbank.ae/en/rulebook/introduction-and-scope-2",
+      "publisher": "Central Bank of the UAE",
+      "title": "Open Finance Regulation",
+      "source_type": "official_regulator",
+      "supports": "Regulatory framework for Open Finance; not proof of health-insurance deployment.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "tdra-uaepass",
+      "url": "https://dgov.tdra.gov.ae/en/services/uae-pass",
+      "publisher": "TDRA / UAE Digital Government",
+      "title": "UAE PASS",
+      "source_type": "official_government",
+      "supports": "National digital identity, authentication and digital signature capabilities.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "doh-aamen",
+      "url": "https://www.doh.gov.ae/en/programs-initiatives/aamen",
+      "publisher": "Abu Dhabi Department of Health",
+      "title": "AAMEN Healthcare Information Security Programme",
+      "source_type": "official_regulator",
+      "supports": "AAMEN, ADHICS V2 and healthcare cybersecurity governance context.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "doh-circular-191-2026",
+      "url": "https://www.doh.gov.ae/-/media/FF8577BD1BFA4892AB35B6AAE235847C.ashx",
+      "publisher": "Abu Dhabi Department of Health",
+      "title": "Circular 191/2026 — Healthcare cloud and backup requirements",
+      "source_type": "official_regulator",
+      "supports": "Multi-cloud and on-site backup requirements for in-scope healthcare entities and service providers.",
+      "publication_date": "2026-09-25",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "core42-csc-sovereign-cloud",
+      "url": "https://www.core42.ai/resources/news/core42-and-csc-sign-mou-to-advance-signature-sovereign-ai-cloud-in-the-uae",
+      "publisher": "Core42",
+      "title": "Core42 and Cyber Security Council sign MoU on sovereign AI cloud",
+      "source_type": "official_company",
+      "supports": "Announced MoU and sovereign AI cloud intent; not proof of operational commissioning.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "eand-core42-ai-compute",
+      "url": "https://www.eand.com/en/news/20-07-26-eand-uae-core42-sovereign-ai-infrastructure.html",
+      "publisher": "e&",
+      "title": "e& UAE and Core42 announce sovereign AI compute infrastructure",
+      "source_type": "official_company",
+      "supports": "Announced in-country sovereign AI compute initiative; deployment and workload use require separate validation.",
+      "publication_date": "2026-07-20",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "uae-health-ict-law",
+      "url": "https://u.ae/en/about-the-uae/digital-uae/whole-of-government-approach/digital-health/ict-in-the-health-sector",
+      "publisher": "UAE Government",
+      "title": "ICT in the health sector",
+      "source_type": "official_government",
+      "supports": "Federal Law No. 2 of 2019 context for health information handling and processing.",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "mohap-agentic-health-policy",
+      "url": "https://mohap.gov.ae/",
+      "publisher": "UAE Ministry of Health and Prevention",
+      "title": "National Policy for the Promotion of Smart Health Services and Artificial Intelligence in the Health Sector — announcement",
+      "source_type": "official_government",
+      "supports": "Policy announcement and agentic AI ambition reported on 26 November 2026; precise policy text and implementation details require document-level capture.",
+      "publication_date": "2026-11-26",
+      "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "wam-malaffi-ai-assistant",
+      "url": "https://www.wam.ae/",
+      "publisher": "Emirates News Agency",
+      "title": "AI-powered physician assistant integrated into Malaffi — announcement",
+      "source_type": "official_news_agency",
+      "supports": "Reported AI physician-assistant integration announcement on 10 November 2026; production scope and outcomes require validation.",
+      "publication_date": "2026-11-10",
+      "accessed_on": "2026-11-30"
+    }
+  ]
+}
