@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "infrastructure_relationship",
+  "note": "Only relationships supported by the cited source are rendered. No edge is inferred from thematic similarity.",
+  "records": [
+    {
+      "id": "infra-rel-001",
+      "source_node_id": "infrastructure:riayati-numr",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "documented_health_data_integration",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP describes Riayati as connected with Malaffi. This records the stated integration, not universal access to every record or data type.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/about-numr"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-002",
+      "source_node_id": "infrastructure:riayati-numr",
+      "target_node_id": "infrastructure:nabidh",
+      "relationship_type": "documented_health_data_integration",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP describes Riayati as connected with NABIDH. This does not establish identical coverage or unrestricted cross-emirate access.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/about-numr"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-003",
+      "source_node_id": "infrastructure:riayati-eclaims",
+      "target_node_id": "infrastructure:riayati-numr",
+      "relationship_type": "platform_relationship",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP presents the e-Claims Post Office as part of the Riayati platform. The exchange functions do not by themselves prove automated adjudication or payment settlement.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/e-claims-post-office"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-004",
+      "source_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "integrated_ai_capability",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports that the AI-powered physician assistant is integrated into Malaffi and available to physicians in Abu Dhabi. It is decision support, not autonomous clinical decision-making.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-005",
+      "source_node_id": "entity:core42",
+      "target_node_id": "infrastructure:core42-sovereign-ai-cloud-mou",
+      "relationship_type": "announced_infrastructure_initiative",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "Core42 is a named party to the announced sovereign AI cloud MoU with the Cyber Security Council. The announcement is not proof of commissioned capacity.",
+      "sources": [
+        {
+          "url": "https://www.core42.ai/resources/news/core42-and-csc-sign-mou-to-advance-signature-sovereign-ai-cloud-in-the-uae"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-006",
+      "source_node_id": "entity:eand",
+      "target_node_id": "infrastructure:eand-core42-sovereign-ai-compute",
+      "relationship_type": "announced_infrastructure_initiative",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "e& UAE is a named party to the announced sovereign AI compute initiative with Core42. Deployment and healthcare workload adoption remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.eand.com/en/news/20-07-26-eand-uae-core42-sovereign-ai-infrastructure.html"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-007",
+      "source_node_id": "entity:microsoft",
+      "target_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "relationship_type": "hosting_infrastructure",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports the Malaffi AI physician assistant is hosted on Microsoft Azure infrastructure in the UAE. This is a hosting relationship for the reported assistant, not a claim that all Malaffi data is hosted there.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    }
+  ]
+}
