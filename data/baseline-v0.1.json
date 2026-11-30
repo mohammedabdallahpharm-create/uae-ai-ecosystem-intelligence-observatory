@@ -1,0 +1,32 @@
+{
+  "baseline_version": "0.1",
+  "prepared_on": "2026-11-30",
+  "scope": "UAE, all seven emirates; international entities included only where a source documents a UAE connection.",
+  "status": "initial_evidence_baseline",
+  "counts": {
+    "entities": 30,
+    "signals": 9,
+    "relationships": 14,
+    "impact_hypotheses": 4
+  },
+  "key_observations": [
+    "Federal AI governance is becoming more institutionally explicit.",
+    "Infrastructure activity spans large-scale compute ambitions and AI-native cloud/model infrastructure exploration.",
+    "Local research and model development is evidenced by TII's Falcon Perception announcement and MBZUAI's research institutes.",
+    "FedAI links federal Agentic AI ambitions with a named cohort of local and international technology partners.",
+    "Workforce initiatives include government participants and teachers."
+  ],
+  "limitations": [
+    "This is an initial evidence baseline, not a complete census.",
+    "Khazna is under review because a direct primary source was not attached in this initial batch.",
+    "Announcements and targets are not proof of implementation, capacity, adoption or economic impact.",
+    "FedAI source is an official Dubai Government portal mirror; seek canonical federal source in next audit."
+  ],
+  "next_research_priorities": [
+    "Verify operational status and capacity of UAE compute assets.",
+    "Expand emirate-level coverage.",
+    "Collect procurement and production-adoption evidence by industry.",
+    "Validate individual FedAI partner roles and formal agreement details.",
+    "Add investment values only from primary disclosures or filings."
+  ]
+}
