@@ -31,3 +31,5 @@
 .status-operational{border-color:#376b5d;color:#8ed8bb}.status-announced{border-color:#78613c;color:#e3c184}.status-regulatory_framework{border-color:#4c6081;color:#a9c5f0}.status-under_review{border-color:#6a5a7a;color:#d2b4e9}
 .infra-footnote{border-top:1px solid #23394c;margin-top:16px;padding-top:12px;font-size:9px;line-height:1.6;color:#748ba1}
 @media(max-width:760px){.infra-layer-grid{grid-template-columns:1fr}.infra-layer>p{min-height:0}}
+
+.svg-ring-label{font:10px 'DM Mono';letter-spacing:1.8px;fill:#6fa8bd;opacity:.9}.infra-node-label{fill:#a9d7e5;font-size:8.5px}.infra-map-node:hover circle,.infra-map-node.node-selected circle{stroke:#e8fbff;filter:drop-shadow(0 0 7px #68c7e8)}.infra-edge{pointer-events:none}.map-foot{gap:12px;flex-wrap:wrap}
