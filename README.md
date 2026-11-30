@@ -9,6 +9,7 @@ An evidence-led observatory tracking how the UAE's artificial intelligence ecosy
 The application provides:
 - **Ecosystem map:** interactive entity and signal nodes, with documented relationships and evidence detail panels.
 - **Signal registry:** dated developments with source links and validation notes.
+- **Infrastructure lens:** eight cross-sector layers and an evidence-labelled registry of healthcare, insurance, financial, identity, cloud, security and AI infrastructure assets.
 - **Seven research radars:** browse the ecosystem through the seven research lenses.
 - **Cross-Radar Intelligence:** impact hypotheses linked to signals, clearly distinguished from established facts.
 - **English / Arabic interface:** language toggle with RTL layout.
@@ -53,6 +54,8 @@ npm run build
 - `src/App.tsx` — interactive observatory interface
 - `src/data/` — application data copied from the canonical research registries
 - `data/registry/` — canonical entity, signal, relationship and impact records
+- `data/infrastructure/` — infrastructure layers, assets and source index
+- `docs/healthcare-agentic-ecosystem-thesis.md` — cross-sector healthcare and agentic AI research thesis
 - `docs/` — methodology and research notes
 
 The canonical research records remain in `data/`. The application copies under `src/data/` are the build-time interface data source and should be refreshed when the registries change.
