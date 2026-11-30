@@ -11,7 +11,7 @@ type Source={url:string};
 type Entity={id:string;name:string;type:string;description:string;primary_radar:string;evidence_status:string;geography?:{location?:string};sources:Source[];notes?:string};
 type Signal={id:string;title:string;event_date:string;summary:string;primary_radar:string;evidence_status:string;signal_type:string;sources:Source[];validation_note?:string};
 type Relationship={id:string;source_entity_id:string;target_record_id:string;relationship_type:string;evidence_note:string;evidence_status:string;sources:Source[]};
-type Impact={id:string;title:string;assessment:string;status:string;radars:string[];indicators:string[];related_signal_ids:string[]};
+type Impact={id:string;title:string;assessment:string;status:string;radars:string[];indicators:string[];related_signal_ids:string[]};\ntype GraphNode={id:string;label:string;kind:'entity'|'record';radar:string;x:number;y:number;degree:number};
 const radars=(radarsData as {radars:Radar[]}).radars;
 const entities=(entitiesData as {records:Entity[]}).records;
 const signals=(signalsData as {records:Signal[]}).records;
@@ -19,7 +19,7 @@ const relationships=(relationshipsData as {records:Relationship[]}).records;
 const impacts=(impactsData as {records:Impact[]}).records;
 const colors=['#66d9c1','#77a9ff','#c39aff','#e9bd70','#f08da8','#73c7ed','#b8d68a'];
 const radarColor=(id:string)=>colors[Math.max(0,radars.findIndex(r=>r.id===id))%colors.length];
-type Selection={kind:'entity'|'signal';id:string}|{kind:'impact';id:string}|null;
+type Selection={kind:'entity'|'signal'|'record';id:string}|{kind:'impact';id:string}|null;
 export default function App(){
  const [tab,setTab]=useState('map'); const [selected,setSelected]=useState<Selection>(null); const [activeRadar,setActiveRadar]=useState('all'); const [query,setQuery]=useState(''); const [lang,setLang]=useState<'en'|'ar'>('en'); const [mobileMenu,setMobileMenu]=useState(false);
  const ar=lang==='ar';
@@ -28,22 +28,27 @@ export default function App(){
  const filteredEntities=entities.filter(e=>(activeRadar==='all'||e.primary_radar===activeRadar)&&(!query||[e.name,e.description,e.type].join(' ').toLowerCase().includes(query.toLowerCase())));
  const filteredSignals=signals.filter(s=>(activeRadar==='all'||s.primary_radar===activeRadar)&&(!query||[s.title,s.summary,s.signal_type].join(' ').toLowerCase().includes(query.toLowerCase())));
  const currentEntity=selected?.kind==='entity'?entityById.get(selected.id):undefined;
- const currentSignal=selected?.kind==='signal'?signalById.get(selected.id):undefined;
+ const currentSignal=selected?.kind==='signal'?signalById.get(selected.id):undefined;\n const currentRecord=selected?.kind==='record'?graphNodes.find(n=>n.id===selected.id):undefined;
  const currentImpact=selected?.kind==='impact'?impacts.find(i=>i.id===selected.id):undefined;
  const t=(en:string,arText:string)=>ar?arText:en;
  const nav: [string, any, string][]=[['map',Network,t('Ecosystem map','خريطة المنظومة')],['signals',Activity,t('Signals','الإشارات')],['radars',Compass,t('Seven radars','الرادارات السبعة')],['impacts',Sparkles,t('Impact watch','مراقبة التأثير')]];
  const counts=[entities.length,signals.length,relationships.length,impacts.length];
- const nodePositions=useMemo(()=>{
-  const out=new Map<string,{x:number;y:number;kind:'entity'|'signal';radar:string}>();
-  const width=1080, col=width/radars.length;
-  radars.forEach((r,idx)=>{
-   const es=entities.filter(e=>e.primary_radar===r.id); const ss=signals.filter(s=>s.primary_radar===r.id);
-   es.forEach((e,i)=>out.set(e.id,{x:idx*col+col/2,y:118+i*82,kind:'entity',radar:r.id}));
-   ss.forEach((s,i)=>out.set(s.id,{x:idx*col+col/2,y:Math.max(430,118+es.length*82+38)+i*70,kind:'signal',radar:r.id}));
-  }); return out;
+ const graphNodes=useMemo<GraphNode[]>(()=>{
+  const degree=new Map<string,number>();
+  relationships.forEach(r=>{degree.set(r.source_entity_id,(degree.get(r.source_entity_id)||0)+1);degree.set(r.target_record_id,(degree.get(r.target_record_id)||0)+1)});
+  const known=new Map(entities.map(e=>[e.id,e]));
+  const ids=[...new Set([...entities.map(e=>e.id),...relationships.flatMap(r=>[r.source_entity_id,r.target_record_id])])];
+  const ordered=ids.sort((a,b)=>(degree.get(b)||0)-(degree.get(a)||0));
+  return ordered.map(id=>{
+   const entity=known.get(id),d=degree.get(id)||0,ring=d>=4?0:d>=2?1:2;
+   const group=ordered.filter(x=>{const q=degree.get(x)||0;return (q>=4?0:q>=2?1:2)===ring});
+   const pos=group.indexOf(id),angle=pos/Math.max(1,group.length)*Math.PI*2+(ring===1?.3:ring===2?.13:0),radius=ring===0?75:ring===1?205:295;
+   return {id,label:entity?.name||id.replaceAll('-',' ').replace(/\\b\\w/g,c=>c.toUpperCase()),kind:entity?'entity':'record',radar:entity?.primary_radar||'',x:540+Math.cos(angle)*radius,y:350+Math.sin(angle)*radius,degree:d};
+  });
  },[]);
+ const nodePositions=useMemo(()=>new Map(graphNodes.map(n=>[n.id,n])),[graphNodes]);
  const mapEdges=relationships.filter(rel=>nodePositions.has(rel.source_entity_id)&&nodePositions.has(rel.target_record_id));
- const selectedRelations=selected?.kind==='entity'?relationships.filter(r=>r.source_entity_id===selected.id||r.target_record_id===selected.id):selected?.kind==='signal'?relationships.filter(r=>r.target_record_id===selected.id||r.source_entity_id===selected.id):[];
+ const selectedRelations=selected?.kind==='entity'||selected?.kind==='signal'||selected?.kind==='record'?relationships.filter(r=>r.source_entity_id===selected.id||r.target_record_id===selected.id):[];
  return <div className="app-shell" dir={ar?'rtl':'ltr'}>
   <aside className={'sidebar '+(mobileMenu?'open':'')}>
    <div className="brand"><div className="brand-mark"><Activity size={21}/></div><div><b>UAE AI</b><span>INTELLIGENCE OBSERVATORY</span></div><button className="close-menu" onClick={()=>setMobileMenu(false)}><X size={18}/></button></div>
@@ -59,11 +64,16 @@ export default function App(){
    <div className="content-toolbar"><div className="tabs">{nav.map(([id,Icon,label])=><button key={String(id)} className={tab===id?'selected':''} onClick={()=>setTab(String(id))}><Icon size={15}/>{label as string}</button>)}</div><div className="toolbar-right"><div className="search"><Search size={15}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder={t('Search entities or signals…','ابحث عن جهة أو إشارة…')}/>{query&&<button onClick={()=>setQuery('')}><X size={13}/></button>}</div><button className="filter-button" onClick={()=>setActiveRadar(activeRadar==='all'?radars[0].id:'all')}><Filter size={15}/>{t('Filter','تصفية')}</button></div></div>
    {tab==='map'&&<section className="panel map-panel"><div className="panel-heading"><div><div className="eyebrow">01 / NETWORK VIEW</div><h2>{t('The connected ecosystem','المنظومة المترابطة')}</h2><p>{t('Explore documented entities and relationships across seven research radars. Select any node to inspect its evidence.','استكشف الجهات والعلاقات الموثقة عبر سبعة رادارات بحثية. اختر أي عنصر لفحص أدلته.')}</p></div><div className="legend"><span><i className="dot entity-dot"/> {t('Entity','جهة')}</span><span><i className="dot signal-dot"/> {t('Signal','إشارة')}</span><span><i className="line-key"/> {t('Documented link','رابط موثق')}</span></div></div>
     <div className="radar-filter"><button className={activeRadar==='all'?'chosen':''} onClick={()=>setActiveRadar('all')}>{t('All radars','كل الرادارات')}</button>{radars.map(r=><button key={r.id} className={activeRadar===r.id?'chosen':''} onClick={()=>setActiveRadar(r.id)}><i style={{background:radarColor(r.id)}}/>{r.name}</button>)}</div>
-    <div className="map-scroll"><svg className="ecosystem-svg" viewBox="0 0 1080 760" role="img" aria-label="Interactive UAE AI ecosystem network">
-      {radars.map((r,i)=><g key={r.id} opacity={activeRadar==='all'||activeRadar===r.id?1:.18}><rect x={i*154+4} y="12" width="146" height="730" rx="12" fill="#0e1d2e" stroke="#203249"/><rect x={i*154+4} y="12" width="146" height="3" rx="2" fill={radarColor(r.id)}/><text x={i*154+77} y="43" textAnchor="middle" className="svg-radar">{String(i+1).padStart(2,'0')} / {r.name.split(',')[0].slice(0,17)}</text></g>)}
-      {mapEdges.map(rel=>{const a=nodePositions.get(rel.source_entity_id)!;const b=nodePositions.get(rel.target_record_id)!;return <path key={rel.id} d={'M '+a.x+' '+(a.y+18)+' C '+a.x+' '+(a.y+65)+', '+b.x+' '+(b.y-65)+', '+b.x+' '+(b.y-17)} className="edge" opacity={(activeRadar==='all'||activeRadar===a.radar||activeRadar===b.radar)?0.7:0.06}/>})}
-      {entities.map(e=>{const p=nodePositions.get(e.id);if(!p)return null;const on=activeRadar==='all'||activeRadar===e.primary_radar;return <g key={e.id} className={'map-node '+(selected?.id===e.id?'node-selected':'')} opacity={on?1:.16} onClick={()=>setSelected({kind:'entity',id:e.id})} tabIndex={0} role="button"><circle cx={p.x} cy={p.y} r="17" fill={radarColor(e.primary_radar)} fillOpacity=".16" stroke={radarColor(e.primary_radar)} strokeWidth="1.4"/><circle cx={p.x} cy={p.y} r="4" fill={radarColor(e.primary_radar)}/><text x={p.x} y={p.y+31} textAnchor="middle" className="svg-node-label">{e.name.length>21?e.name.slice(0,19)+'…':e.name}</text></g>})}
-      {signals.map(s=>{const p=nodePositions.get(s.id);if(!p)return null;const on=activeRadar==='all'||activeRadar===s.primary_radar;return <g key={s.id} className={'map-node signal-node '+(selected?.id===s.id?'node-selected':'')} opacity={on?1:.14} onClick={()=>setSelected({kind:'signal',id:s.id})} tabIndex={0} role="button"><rect x={p.x-7} y={p.y-7} width="14" height="14" rx="3" transform={'rotate(45 '+p.x+' '+p.y+')'} fill="#e9bd70" stroke="#f3d18f"/><text x={p.x} y={p.y+25} textAnchor="middle" className="svg-node-label">{s.title.length>22?s.title.slice(0,20)+'…':s.title}</text></g>})}
+    <div className="map-scroll"><svg className="ecosystem-svg" viewBox="0 0 1080 700" role="img" aria-label="Interactive UAE AI ecosystem network">
+      <defs>
+       <marker id="arrow-teal" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#54c9b0"/></marker>
+       <marker id="arrow-blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#54a8db"/></marker>
+       <marker id="arrow-violet" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#b89af2"/></marker>
+       <marker id="arrow-white" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#dce9ef"/></marker>
+      </defs>
+      <circle cx="540" cy="350" r="320" fill="none" stroke="#203b4d" strokeDasharray="3 9"/><circle cx="540" cy="350" r="215" fill="none" stroke="#1c3547" strokeDasharray="2 10"/>
+      {mapEdges.map(rel=>{const a=nodePositions.get(rel.source_entity_id)!;const b=nodePositions.get(rel.target_record_id)!;const dx=b.x-a.x,dy=b.y-a.y,len=Math.max(1,Math.hypot(dx,dy));const sx=a.x+dx/len*25,sy=a.y+dy/len*25,ex=b.x-dx/len*27,ey=b.y-dy/len*27;const color=/invest|capital|AIP/i.test(rel.relationship_type)?'#b89af2':/technology|builder|compute/i.test(rel.relationship_type)?'#54a8db':/partner|collabor|programme/i.test(rel.relationship_type)?'#54c9b0':'#dce9ef';const marker=color==='#b89af2'?'arrow-violet':color==='#54a8db'?'arrow-blue':color==='#54c9b0'?'arrow-teal':'arrow-white';return <path key={rel.id} d={'M '+sx+' '+sy+' Q '+((sx+ex)/2+12)+' '+((sy+ey)/2-22)+' '+ex+' '+ey} fill="none" stroke={color} strokeWidth="1.5" strokeOpacity=".72" markerEnd={'url(#'+marker+')'} className="edge"/>})}
+      {graphNodes.map(n=>{const entity=entityById.get(n.id);const active=activeRadar==='all'||!entity||activeRadar===n.radar;const radius=Math.min(43,17+n.degree*5);return <g key={n.id} className={'map-node '+(selected?.id===n.id?'node-selected':'')} opacity={active?1:.13} onClick={()=>setSelected(entity?{kind:'entity',id:n.id}:{kind:'record',id:n.id})} tabIndex={0} role="button"><circle cx={n.x} cy={n.y} r={radius} fill={entity?radarColor(n.radar):'#e9bd70'} fillOpacity=".12" stroke={entity?radarColor(n.radar):'#e9bd70'} strokeWidth="1.5"/><circle cx={n.x} cy={n.y} r={Math.max(3,radius*.18)} fill={entity?radarColor(n.radar):'#e9bd70'}/><text x={n.x} y={n.y+radius+14} textAnchor="middle" className="svg-node-label">{n.label.length>23?n.label.slice(0,21)+'…':n.label}</text></g>})}
     </svg></div>
     <div className="map-foot"><span>{t('Showing','يعرض')} <b>{filteredEntities.length}</b> {t('entities and','جهة و')} <b>{filteredSignals.length}</b> {t('signals','إشارة')}</span><span>{relationships.length} {t('documented relationships in registry','علاقة موثقة في السجل')}</span></div>
    </section>}
@@ -74,7 +84,7 @@ export default function App(){
   </main>
   {selected&&<div className="detail-backdrop" onClick={()=>setSelected(null)}><aside className="detail-panel" onClick={e=>e.stopPropagation()}><div className="detail-head"><span>{t('RECORD DETAIL','تفاصيل السجل')}</span><button onClick={()=>setSelected(null)}><X size={18}/></button></div>
    {currentEntity&&<><div className="detail-type">ENTITY / {currentEntity.type.replaceAll('_',' ').toUpperCase()}</div><h2>{currentEntity.name}</h2><p className="detail-desc">{currentEntity.description}</p><div className="detail-meta"><span>{currentEntity.geography?.location||'UAE'}</span><span className="verified"><ShieldCheck size={13}/>{currentEntity.evidence_status}</span></div><div className="detail-section"><h4>PRIMARY RADAR</h4><p>{radars.find(r=>r.id===currentEntity.primary_radar)?.name}</p></div><div className="detail-section"><h4>DOCUMENTED RELATIONSHIPS ({selectedRelations.length})</h4>{selectedRelations.map(r=><div className="relation-item" key={r.id}><b>{r.relationship_type.replaceAll('_',' ')}</b><p>{r.evidence_note}</p></div>)}</div>{currentEntity.notes&&<div className="detail-section"><h4>RESEARCH NOTE</h4><p>{currentEntity.notes}</p></div>}<Sources sources={currentEntity.sources}/></>}
-   {currentSignal&&<><div className="detail-type">SIGNAL / {currentSignal.signal_type.replaceAll('_',' ').toUpperCase()}</div><h2>{currentSignal.title}</h2><p className="detail-desc">{currentSignal.summary}</p><div className="detail-meta"><span>{currentSignal.event_date}</span><span className="verified"><ShieldCheck size={13}/>{currentSignal.evidence_status}</span></div><div className="detail-section"><h4>PRIMARY RADAR</h4><p>{radars.find(r=>r.id===currentSignal.primary_radar)?.name}</p></div><div className="detail-section"><h4>VALIDATION NOTE</h4><p>{currentSignal.validation_note||'No additional validation note.'}</p></div><div className="detail-section"><h4>LINKED RELATIONSHIPS ({selectedRelations.length})</h4>{selectedRelations.map(r=><div className="relation-item" key={r.id}><b>{r.relationship_type.replaceAll('_',' ')}</b><p>{r.evidence_note}</p></div>)}</div><Sources sources={currentSignal.sources}/></>}
+   {currentRecord&&<><div className="detail-type">CONNECTED RECORD / TARGET</div><h2>{currentRecord.label}</h2><p className="detail-desc">This connected record is referenced by the documented relationships below. Its classification and supporting evidence remain subject to registry enrichment.</p><div className="detail-section"><h4>RELATIONSHIP EVIDENCE ({selectedRelations.length})</h4>{selectedRelations.map(r=><div className="relation-item" key={r.id}><b>{r.relationship_type.replaceAll('_',' ')}</b><p>{r.evidence_note}</p></div>)}</div><Sources sources={selectedRelations.flatMap(r=>r.sources||[]).filter((v,i,a)=>a.findIndex(x=>x.url===v.url)===i)}/></>}\n   {currentSignal&&<><div className="detail-type">SIGNAL / {currentSignal.signal_type.replaceAll('_',' ').toUpperCase()}</div><h2>{currentSignal.title}</h2><p className="detail-desc">{currentSignal.summary}</p><div className="detail-meta"><span>{currentSignal.event_date}</span><span className="verified"><ShieldCheck size={13}/>{currentSignal.evidence_status}</span></div><div className="detail-section"><h4>PRIMARY RADAR</h4><p>{radars.find(r=>r.id===currentSignal.primary_radar)?.name}</p></div><div className="detail-section"><h4>VALIDATION NOTE</h4><p>{currentSignal.validation_note||'No additional validation note.'}</p></div><div className="detail-section"><h4>LINKED RELATIONSHIPS ({selectedRelations.length})</h4>{selectedRelations.map(r=><div className="relation-item" key={r.id}><b>{r.relationship_type.replaceAll('_',' ')}</b><p>{r.evidence_note}</p></div>)}</div><Sources sources={currentSignal.sources}/></>}
    {currentImpact&&<><div className="detail-type">CROSS-RADAR / ANALYTICAL HYPOTHESIS</div><h2>{currentImpact.title}</h2><p className="detail-desc">{currentImpact.assessment}</p><div className="detail-meta"><span>STATUS: {currentImpact.status.toUpperCase()}</span><span className="hypothesis-label">NOT A FACT</span></div><div className="detail-section"><h4>RADARS INVOLVED</h4><p>{currentImpact.radars.map(id=>radars.find(r=>r.id===id)?.name).join(' · ')}</p></div><div className="detail-section"><h4>INDICATORS TO MONITOR</h4>{currentImpact.indicators.map(x=><div className="indicator" key={x}><CircleDot size={13}/>{x}</div>)}</div><div className="detail-section"><h4>RELATED SIGNALS</h4>{currentImpact.related_signal_ids.map(id=><div className="relation-item" key={id}><b>{signalById.get(id)?.title||id}</b><p>{signalById.get(id)?.event_date||'Signal record'}</p></div>)}</div></>}
   </aside></div>}
  </div>;
