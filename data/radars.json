@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "radars": [
+    {
+      "id": "government-strategy-policy",
+      "name": "Government, Strategy & Policy",
+      "description": "National and emirate-level strategies, regulation, governance, public-sector programs, and institutional mandates."
+    },
+    {
+      "id": "infrastructure-compute",
+      "name": "Infrastructure & Compute",
+      "description": "Data centres, compute capacity, cloud infrastructure, chips, energy, connectivity, and enabling infrastructure."
+    },
+    {
+      "id": "models-research-innovation",
+      "name": "Models, Research & Innovation",
+      "description": "AI models, foundational research, applied research, scientific institutions, intellectual property, and innovation."
+    },
+    {
+      "id": "platforms-agentic-systems",
+      "name": "AI Platforms & Agentic Systems",
+      "description": "AI platforms, enterprise tooling, agents, orchestration, automation systems, and deployment capabilities."
+    },
+    {
+      "id": "industry-adoption-transformation",
+      "name": "Industry Adoption & Transformation",
+      "description": "Evidence of AI adoption and operational transformation across UAE industries and public services."
+    },
+    {
+      "id": "capital-investment-partnerships",
+      "name": "Capital, Investment & Partnerships",
+      "description": "Investment, financing, acquisitions, joint ventures, strategic alliances, and ecosystem partnerships."
+    },
+    {
+      "id": "talent-workforce-education",
+      "name": "Talent, Workforce & Education",
+      "description": "AI skills, education, research talent, workforce transitions, hiring demand, and institutional capability-building."
+    }
+  ],
+  "cross_radar_intelligence": {
+    "is_eighth_radar": false,
+    "description": "An analytical layer that connects validated entities, signals, relationships, and impacts across the seven radars."
+  }
+}
