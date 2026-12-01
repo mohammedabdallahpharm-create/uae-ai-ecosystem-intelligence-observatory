@@ -295,18 +295,6 @@
       "source_record_id": "hbmsu"
     },
     {
-      "record_id": "entity:fedai",
-      "record_kind": "entity",
-      "primary_functional_layer": "platforms-agentic",
-      "functional_layers": [
-        "platforms-agentic",
-        "governance-policy",
-        "adoption-workforce"
-      ],
-      "classification_basis": "National Agentic AI ecosystem/platform announced with first cohort; distinguish announced architecture from production adoption.",
-      "source_record_id": "fedai"
-    },
-    {
       "record_id": "entity:eand",
       "record_kind": "entity",
       "primary_functional_layer": "compute-connectivity",
@@ -539,6 +527,18 @@
       ],
       "classification_basis": "AI-assisted clinical information retrieval integrated with Malaffi; clinical decisions remain with physicians.",
       "source_record_id": "malaffi-ai-physician-assistant"
+    },
+    {
+      "record_id": "infrastructure:fedai",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "platforms-agentic",
+        "governance-policy"
+      ],
+      "classification_basis": "National Agentic AI platform announced by the UAE Government; classify as a platform capability, not a legal entity. Announcement does not prove every component is commissioned.",
+      "source_record_id": "fedai"
     }
   ]
 }
