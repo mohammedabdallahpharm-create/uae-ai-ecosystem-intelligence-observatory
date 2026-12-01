@@ -56,7 +56,7 @@ export default function App(){
  const selectedInfrastructureEntityRelations=currentEntity?infrastructureRelationships.filter(r=>r.source_node_id===`entity:${currentEntity.id}`||r.target_node_id===`entity:${currentEntity.id}`):[];
  const t=(en:string,arText:string)=>ar?arText:en;
  const nav: [string, any, string][]=[['map',Network,t('Ecosystem map','خريطة المنظومة')],['infrastructure',Layers3,t('Infrastructure lens','عدسة البنية التحتية')],['signals',Activity,t('Signals','الإشارات')],['radars',Compass,t('Seven radars','الرادارات السبعة')],['impacts',Sparkles,t('Impact watch','مراقبة التأثير')]];
- const counts=[entities.length,signals.length,relationships.length,impacts.length];
+ const counts=[entities.length,signals.length,relationships.length+infrastructureRelationships.length,impacts.length];
  const graphNodes=useMemo<GraphNode[]>(()=>{
   const degree=new Map<string,number>();
   relationships.forEach(r=>{degree.set(r.source_entity_id,(degree.get(r.source_entity_id)||0)+1);degree.set(r.target_record_id,(degree.get(r.target_record_id)||0)+1)});
