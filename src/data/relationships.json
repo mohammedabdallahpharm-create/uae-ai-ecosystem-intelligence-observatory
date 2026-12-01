@@ -183,6 +183,227 @@
           "url": "https://www.mgx.ae/our-portfolio"
         }
       ]
+    },
+    {
+      "id": "rel-fedai-01",
+      "source_entity_id": "g42",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names G42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-02",
+      "source_entity_id": "inception",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Inception42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-03",
+      "source_entity_id": "presight",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Presight in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-04",
+      "source_entity_id": "core42",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Core42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-05",
+      "source_entity_id": "eand",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Etisalat (e&) in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-06",
+      "source_entity_id": "du",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names du in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-07",
+      "source_entity_id": "moro-hub",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Moro Hub in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-08",
+      "source_entity_id": "microsoft",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Microsoft in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-09",
+      "source_entity_id": "ibm",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names IBM in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-10",
+      "source_entity_id": "oracle",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Oracle in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-11",
+      "source_entity_id": "google",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Google in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-12",
+      "source_entity_id": "aws",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Amazon Web Services in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-13",
+      "source_entity_id": "cohere",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Cohere in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-14",
+      "source_entity_id": "saal",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names SAAL in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-15",
+      "source_entity_id": "open-innovation",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Open Innovation in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-16",
+      "source_entity_id": "arabic-ai",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Arabic.AI in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "rel-fedai-17",
+      "source_entity_id": "edc",
+      "target_record_id": "fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names EDC in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
     }
   ]
 }
