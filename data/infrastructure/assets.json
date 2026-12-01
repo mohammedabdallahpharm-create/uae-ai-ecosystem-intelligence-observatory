@@ -655,6 +655,35 @@
       "confidence": "medium",
       "notes": "Portfolio-level record based on Khazna's official homepage. The figures are operator-reported and require facility-level reconciliation; this aggregate record must not be interpreted as 30 independently verified AI compute facilities or as proof of available GPU capacity.",
       "operator_name": "Khazna Data Centers"
+    },
+    {
+      "id": "fedai",
+      "name": "National Agentic AI Technology Ecosystem (FedAI)",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "national_agentic_ai_platform",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "government",
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "shared secure environment for federal entities to develop and operate Agentic AI solutions",
+        "support for commercial and open-source models",
+        "sovereign hosting of open-source models",
+        "National AI Gateway for approved suppliers, solutions and technical integration requirements",
+        "shared procurement and reuse of government AI applications"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "fedai-platform"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "high",
+      "notes": "The 27 November 2026 government announcement confirms FedAI's launch and describes its intended/shared platform capabilities. The platform is classified as announced, not as proof that all capabilities are commissioned or that partner-specific solutions are in production. The 50% Agentic AI target is a government ambition, not an achieved deployment metric."
     }
   ]
 }
