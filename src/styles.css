@@ -48,3 +48,12 @@
 .relationship-edge{stroke-linecap:round;stroke-linejoin:round}
 .edge.relationship-edge:hover{filter:drop-shadow(0 0 3px currentColor)}
 @media(max-width:760px){.map-zoom-controls{top:8px;right:8px;padding:5px;min-width:84px}.map-zoom-controls button{width:32px;height:30px}.map-zoom-controls .links-toggle{width:auto;min-width:70px;font-size:8px}[dir=rtl] .map-zoom-controls{right:auto;left:8px}}
+
+
+/* Relationship explorer: make meaning, source claims, and evidence limits distinct */
+.relationship-explanation{background:linear-gradient(135deg,rgba(35,91,83,.16),rgba(16,34,53,.12));border:1px solid rgba(104,199,174,.22);border-radius:9px;padding:15px 13px;margin:12px 0;}
+.relationship-explanation h4{color:#8edbc7;}
+.relationship-explanation p,.relationship-boundary p{font-size:12px;line-height:1.75;color:#c4d4df;}
+.relationship-boundary{background:rgba(121,94,54,.10);border:1px solid rgba(201,166,105,.20);border-radius:9px;padding:13px;margin:12px 0;}
+.relationship-boundary h4{color:#d9bc83;}
+.relationship-edge:focus{outline:none;stroke:#fff;stroke-width:4;stroke-opacity:1;filter:drop-shadow(0 0 4px #8fd8e8);}
