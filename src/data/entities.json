@@ -547,21 +547,24 @@
     },
     {
       "id": "saal",
-      "name": "SAAL",
-      "type": "organisation_unresolved",
+      "name": "Saal.ai",
+      "type": "company",
       "geography": {
         "country": "United Arab Emirates",
-        "location": "UAE-linked; precise legal identity/location not resolved"
+        "location": "Abu Dhabi"
       },
       "primary_radar": "platforms-agentic-systems",
-      "description": "Named partner in the first FedAI cohort; specific technical scope not published in the cohort announcement.",
-      "evidence_status": "under_review",
+      "description": "Abu Dhabi-based applied AI solutions company and named first-cohort partner in FedAI.",
+      "evidence_status": "verified",
       "sources": [
+        {
+          "url": "https://www.saal.ai/en/company/"
+        },
         {
           "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
         }
       ],
-      "notes": "The cohort announcement confirms the name SAAL as a partner, but the legal identity and specific technical role require resolution. Do not infer capabilities from cohort membership."
+      "notes": "The UAE Government announcement uses the name SAAL; the company's official brand is Saal.ai. The official company site identifies its Abu Dhabi presence and applied AI business. Its precise FedAI technical scope remains unpublished; membership must not be treated as an assigned delivery role."
     },
     {
       "id": "open-innovation",
@@ -587,17 +590,20 @@
       "type": "company",
       "geography": {
         "country": "United Arab Emirates",
-        "location": "UAE"
+        "location": "Dubai office; founded in Amman, Jordan"
       },
       "primary_radar": "models-research-innovation",
-      "description": "Named partner in the first FedAI cohort; Arabic-language model or platform contribution is not specified in the government cohort announcement.",
+      "description": "Arabic-first AI company building language models, enterprise applications and governed agentic workflows; named first-cohort partner in FedAI.",
       "evidence_status": "verified",
       "sources": [
+        {
+          "url": "https://arabic.ai/company/"
+        },
         {
           "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
         }
       ],
-      "notes": "The cohort announcement verifies first-cohort membership only. Do not infer model access, deployment, or a technical role from membership."
+      "notes": "The company's official website states it was founded in Amman as Tarjama in 2008 and lists a Dubai office. Retain Arabic.AI as the current company/brand record; do not assume UAE origin or assign a FedAI technical role from cohort membership."
     },
     {
       "id": "edc",
