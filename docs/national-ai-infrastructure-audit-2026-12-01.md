@@ -10,11 +10,11 @@ This audit reviewed the registry and application copies on the `feat/unified-nat
 
 The UAE Government's 27 November 2026 announcement names 17 first-cohort partners. The registry previously contained only 13 matching partner records (with source-era naming differences for Etisalat/e& and Inception/Inception42) and contained no cohort-membership edges.
 
-- Added provisional records for SAAL, Open Innovation, Arabic.AI and EDC.
+- Added records for Saal.ai (the company brand named as SAAL in the government announcement), Arabic.AI, Open Innovation and EDC.
 - Retained existing IDs for `eand` and `inception` to avoid breaking references; corrected the display names/aliases to e& (Etisalat) and Inception42.
 - Added 17 `first_cohort_partner` edges from partner entity records to the typed FedAI infrastructure-platform node.
 - Every edge explicitly states that cohort membership does not establish technical scope, contract, deployment or operational integration.
-- SAAL, Open Innovation and EDC remain `under_review` for canonical legal identity; EDC is not expanded because the announcement gives only the acronym.
+- Saal.ai and Arabic.AI now have direct company-source identity records. Open Innovation and EDC remain `under_review` for canonical legal identity; EDC is not expanded because the announcement gives only the acronym.
 
 **Modelling correction:** FedAI is a national platform/ecosystem, not a legal entity. It has been moved out of the legacy entity registry and into the infrastructure/platform asset registry as `infrastructure:fedai`, with announced maturity. Its 17 cohort links now use explicit entity-to-infrastructure endpoints. This is a targeted typed-record correction; other project/model/strategy records still require the wider namespaced-record migration.
 
@@ -36,7 +36,7 @@ Khazna was already present but had no source and was marked under review. Its of
 
 ## Counts after this update
 
-- Entity registry records: 33 (FedAI is excluded from organisation count; three provisional participant identities remain under review).
+- Entity registry records: 33 (FedAI is excluded from organisation count; two provisional participant identities remain under review).
 - Entity relationship records: 14 (unchanged; existing project/model/strategy links retained).
 - Infrastructure assets: 22 (17 prior + 4 du/Khazna additions + FedAI platform).
 - Infrastructure relationship records: 28 (7 prior + 4 du/Khazna edges + 17 FedAI cohort-membership edges).
