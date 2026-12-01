@@ -33,3 +33,7 @@
 @media(max-width:760px){.infra-layer-grid{grid-template-columns:1fr}.infra-layer>p{min-height:0}}
 
 .svg-ring-label{font:10px 'DM Mono';letter-spacing:1.8px;fill:#6fa8bd;opacity:.9}.infra-node-label{fill:#a9d7e5;font-size:8.5px}.infra-map-node:hover circle,.infra-map-node.node-selected circle{stroke:#e8fbff;filter:drop-shadow(0 0 7px #68c7e8)}.infra-edge{pointer-events:none}.map-foot{gap:12px;flex-wrap:wrap}
+
+
+/* Unified concentric national ecosystem map */
+.relationship-edge{cursor:pointer;pointer-events:stroke;transition:stroke-opacity .15s ease,stroke-width .15s ease}.relationship-edge:hover{stroke-opacity:1;stroke-width:4}.ai-ring-label{fill:#b9aaf0}.shared-ring-label{fill:#d8bd7e}.core-infra-node:hover circle,.shared-infra-node:hover circle,.sector-infra-node:hover circle{filter:drop-shadow(0 0 7px currentColor)}
