@@ -177,6 +177,16 @@
       "source_type": "official_company",
       "supports": "Company-reported portfolio figures: 30 live data centres, six ongoing projects and 673 MW capacity across the UAE portfolio; not independent facility-level verification.",
       "accessed_on": "2026-12-01"
+    },
+    {
+      "id": "fedai-platform",
+      "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/",
+      "publisher": "Dubai Protocol Department / UAE Government",
+      "title": "First cohort of partners in the National Agentic AI Technology Ecosystem (FedAI)",
+      "source_type": "official_government",
+      "publication_date": "2026-11-27",
+      "supports": "FedAI launch, shared platform purpose, sovereign hosting and National AI Gateway; confirms first cohort membership of 17 named partners, but does not allocate detailed technical roles to each partner.",
+      "accessed_on": "2026-12-01"
     }
   ]
 }
