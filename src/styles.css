@@ -57,3 +57,21 @@
 .relationship-boundary{background:rgba(121,94,54,.10);border:1px solid rgba(201,166,105,.20);border-radius:9px;padding:13px;margin:12px 0;}
 .relationship-boundary h4{color:#d9bc83;}
 .relationship-edge:focus{outline:none;stroke:#fff;stroke-width:4;stroke-opacity:1;filter:drop-shadow(0 0 4px #8fd8e8);}
+
+
+/* Keep the ecosystem map visible while relationship details are open. */
+.detail-backdrop{background:rgba(1,8,16,.10)}
+@media(max-width:760px){
+  .detail-backdrop{align-items:flex-end;background:rgba(1,8,16,.28)}
+  .detail-panel{
+    width:100%;
+    height:auto;
+    max-height:72vh;
+    border-left:0;
+    border-top:1px solid #2b4257;
+    border-radius:16px 16px 0 0;
+    padding:18px 18px max(20px,env(safe-area-inset-bottom));
+    box-shadow:0 -16px 50px #0008;
+  }
+  .detail-head{margin-bottom:18px}
+}
