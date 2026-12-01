@@ -539,6 +539,91 @@
       ],
       "classification_basis": "National Agentic AI platform announced by the UAE Government; classify as a platform capability, not a legal entity. Announcement does not prove every component is commissioned.",
       "source_record_id": "fedai"
+    },
+    {
+      "record_id": "entity:saal",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "saal"
+    },
+    {
+      "record_id": "entity:open-innovation",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "open-innovation"
+    },
+    {
+      "record_id": "entity:arabic-ai",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "arabic-ai"
+    },
+    {
+      "record_id": "entity:edc",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; canonical identity and technical role remain unresolved.",
+      "source_record_id": "edc"
+    },
+    {
+      "record_id": "infrastructure:du-national-hyperai",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "platforms-agentic",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Operator-announced sovereign inference and agentic platform; operational availability is operator-reported, not independently verified.",
+      "source_record_id": "du-national-hyperai"
+    },
+    {
+      "record_id": "infrastructure:du-national-hypercloud",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cloud-compute-data",
+      "functional_layers": [
+        "cloud-compute-data",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Operator-described sovereign cloud platform underlying National HyperAI.",
+      "source_record_id": "du-national-hypercloud"
+    },
+    {
+      "record_id": "infrastructure:du-data-centre-footprint",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Aggregate portfolio of five live sites reported by du; individual facilities not identified in the source.",
+      "source_record_id": "du-data-centre-footprint"
+    },
+    {
+      "record_id": "infrastructure:khazna-uae-data-centre-portfolio",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Aggregate portfolio-level record based on Khazna's official website; capacity and site counts remain operator-reported.",
+      "source_record_id": "khazna-uae-data-centre-portfolio"
     }
   ]
 }
