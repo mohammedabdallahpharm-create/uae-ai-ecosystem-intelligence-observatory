@@ -230,3 +230,22 @@ It deliberately does not rewrite existing source records or change the graph ren
 - Entity headquarters and UAE presence are not conflated.
 - Models, programmes, policies and projects are not rendered as companies.
 - Existing graph counts and views remain stable until migration tests pass.
+
+## 14. Layered concentric map presentation
+
+The primary interface is one national graph presented through concentric visual layers. The rings are a navigation and visual grouping device; they do **not** assert that every record in one ring is directly connected to every record in another.
+
+- **Inner layer — UAE AI infrastructure and ecosystem:** national AI ecosystem entities and AI/cloud infrastructure initiatives classified in the functional taxonomy.
+- **Middle layer — shared national enablers:** cross-sector payment rails, open-finance infrastructure and digital identity/trust capabilities.
+- **Outer sector layer — healthcare and health insurance:** health information exchanges, payer-provider transaction infrastructure, health data standards, healthcare security/resilience requirements and healthcare AI capabilities.
+- **Future sector layers:** additional sectors can be introduced as new typed records and evidence-backed relationships without creating a separate graph or changing the meaning of existing records.
+
+The current baseline places 2 AI/cloud infrastructure assets in the inner infrastructure layer, 4 shared enablers in the middle layer and 11 healthcare/health-insurance assets in the outer sector layer. All 30 current entity records remain part of the national AI ecosystem core. These counts describe the current registry and its presentation, not completeness of the UAE ecosystem.
+
+### Relationship inspection
+
+Every rendered relationship edge is selectable. Selecting an edge opens its relationship type, evidence note, evidence status, confidence where available, endpoints and source links. Relationship records remain separate from node records.
+
+Infrastructure relationship endpoints use namespaced IDs such as `entity:core42` and `infrastructure:core42-sovereign-ai-cloud-mou`. The renderer resolves entity aliases against the existing entity registry so cross-layer links are visible without duplicating entity records or changing source data.
+
+The rings are not evidence. Only explicit relationship records with supporting sources produce edges. Announced initiatives remain visibly distinct in their asset detail from operational infrastructure.
