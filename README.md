@@ -32,14 +32,23 @@ Cross-Radar Intelligence connects records across these lenses. It is an analytic
 
 Every factual record should be traceable to a source. We distinguish verified evidence from analysis and hypotheses. An announcement or stated target is not treated as proof of implementation, operational capacity, adoption, or outcomes.
 
-## Current baseline (v0.1)
+## Original baseline (v0.1)
 
 - 30 entities
 - 9 dated signals
 - 14 documented relationships
 - 4 impact hypotheses under monitoring
 
-The baseline is a first research cut, not a complete census of the UAE AI ecosystem. Known gaps include operational commissioning evidence, production adoption, procurement, partner-role detail, and geographic coverage across all emirates.
+The v0.1 baseline is a historical first research cut, not a complete census of the UAE AI ecosystem. Known gaps include operational commissioning evidence, production adoption, procurement, partner-role detail, and geographic coverage across all emirates.
+
+## Latest audited registry snapshot — 1 December 2026
+
+- 33 entity records (including three provisional FedAI partner identities under review)
+- 22 infrastructure/platform assets
+- 14 entity-to-record relationships
+- 28 entity-to-infrastructure or infrastructure-to-infrastructure relationships, including 17 verified FedAI first-cohort membership links
+
+See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current registry, not a complete census of the UAE ecosystem.
 
 ## Local development
 
