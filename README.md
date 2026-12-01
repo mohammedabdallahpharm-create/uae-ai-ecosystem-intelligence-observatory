@@ -43,7 +43,7 @@ The v0.1 baseline is a historical first research cut, not a complete census of t
 
 ## Latest audited registry snapshot — 1 December 2026
 
-- 33 entity records (including three provisional FedAI partner identities under review)
+- 33 entity records (including two provisional FedAI partner identities under review)
 - 22 infrastructure/platform assets
 - 14 entity-to-record relationships
 - 28 entity-to-infrastructure or infrastructure-to-infrastructure relationships, including 17 verified FedAI first-cohort membership links
