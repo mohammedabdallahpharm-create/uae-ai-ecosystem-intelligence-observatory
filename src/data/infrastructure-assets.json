@@ -535,6 +535,155 @@
         "Abu Dhabi Department of Health"
       ],
       "operator_name": "Abu Dhabi Health Data Services (ADHDS), M42"
+    },
+    {
+      "id": "du-national-hyperai",
+      "name": "du National HyperAI",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "sovereign_ai_inference_and_agentic_platform",
+      "operator_entity_id": "du",
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "sovereign AI inference",
+        "GPU as a Service",
+        "Model as a Service",
+        "agentic workflow orchestration",
+        "MLOps and curated open-weight models"
+      ],
+      "integration_ids": [
+        "du-national-hypercloud",
+        "du-data-centre-footprint"
+      ],
+      "source_ids": [
+        "du-national-hyperai"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "medium",
+      "notes": "du announced the platform on 16 November 2026 and says it is available immediately. The operational status is based on the operator's own announcement; no independent production workload, utilisation, service-level or customer deployment evidence has been established. du reports NVIDIA bare-metal GPU compute as part of the stack.",
+      "operator_name": "du Tech"
+    },
+    {
+      "id": "du-national-hypercloud",
+      "name": "du National Hypercloud",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "sovereign_hyperscale_cloud_platform",
+      "operator_entity_id": "du",
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "sovereign hyperscale cloud",
+        "in-country data processing and storage as described by operator",
+        "Cyber Security Council certification as reported by du"
+      ],
+      "integration_ids": [
+        "du-national-hyperai",
+        "du-data-centre-footprint"
+      ],
+      "source_ids": [
+        "du-national-hyperai"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "medium",
+      "notes": "du states that National HyperAI is built directly on National Hypercloud and describes the cloud as certified by the UAE Cyber Security Council. These are operator-reported claims; the certificate scope and independent service validation have not yet been checked.",
+      "operator_name": "du Tech"
+    },
+    {
+      "id": "du-data-centre-footprint",
+      "name": "du UAE Data Centre Footprint (five live sites, operator-reported)",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "data_centre_portfolio",
+      "operator_entity_id": "du",
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "five live data centres reported by du",
+        "liquid-cooled hyperscale data-centre infrastructure",
+        "national fibre and 5.5G connectivity"
+      ],
+      "integration_ids": [
+        "du-national-hypercloud",
+        "du-national-hyperai"
+      ],
+      "source_ids": [
+        "du-national-hyperai"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "medium",
+      "notes": "The 16 November 2026 du announcement says du owns and operates the underlying digital stack across five live UAE data centres. The five facilities are represented as one portfolio-level record because the announcement does not name each site; do not count this as five individually verified facility nodes.",
+      "operator_name": "du"
+    },
+    {
+      "id": "khazna-uae-data-centre-portfolio",
+      "name": "Khazna UAE Data Centre Portfolio",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "data_centre_portfolio",
+      "operator_entity_id": "khazna",
+      "sector_scope": [
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "data-centre design, build and operation",
+        "30 live data centres reported by operator",
+        "six ongoing data-centre projects reported by operator",
+        "673 MW portfolio capacity reported by operator"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "khazna-portfolio"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "medium",
+      "notes": "Portfolio-level record based on Khazna's official homepage. The figures are operator-reported and require facility-level reconciliation; this aggregate record must not be interpreted as 30 independently verified AI compute facilities or as proof of available GPU capacity.",
+      "operator_name": "Khazna Data Centers"
+    },
+    {
+      "id": "fedai",
+      "name": "National Agentic AI Technology Ecosystem (FedAI)",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "national_agentic_ai_platform",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "government",
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "UAE-wide"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "shared secure environment for federal entities to develop and operate Agentic AI solutions",
+        "support for commercial and open-source models",
+        "sovereign hosting of open-source models",
+        "National AI Gateway for approved suppliers, solutions and technical integration requirements",
+        "shared procurement and reuse of government AI applications"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "fedai-platform"
+      ],
+      "last_verified_at": "2026-12-01",
+      "confidence": "high",
+      "notes": "The 27 November 2026 government announcement confirms FedAI's launch and describes its intended/shared platform capabilities. The platform is classified as announced, not as proof that all capabilities are commissioned or that partner-specific solutions are in production. The 50% Agentic AI target is a government ambition, not an achieved deployment metric."
     }
   ]
 }

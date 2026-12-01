@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "record_taxonomy",
+  "description": "Additive functional classification for the national ecosystem graph. This file does not alter source records, evidence status, or operational status.",
+  "id_convention": "<record_kind>:<source_record_id>; IDs are globally namespaced across entity, infrastructure, project, model, programme, policy, strategy and platform records.",
+  "functional_layers": {
+    "governance-policy": "National governance, policy, regulation and coordination",
+    "compute-connectivity": "Data centres, compute, cloud, telecoms and connectivity",
+    "models-research": "AI research, foundation models, model development and research institutions",
+    "platforms-agentic": "AI platforms, model services, orchestration and agentic systems",
+    "capital-investment": "Capital formation, investment and strategic financing",
+    "adoption-workforce": "Enterprise adoption, analytics applications, education and workforce capability",
+    "health-data-interoperability": "Healthcare data exchange, interoperability and clinical information",
+    "health-insurance-transactions": "Payer-provider transactions, claims exchange and reporting",
+    "payments-financial-markets": "Payment rails, financial market infrastructure and open finance",
+    "digital-identity-trust": "Digital identity, authentication and trust services",
+    "cybersecurity-privacy-governance": "Cybersecurity, privacy, legal controls and resilience",
+    "ai-agentic-systems": "Deployed or announced AI assistants, agents and agentic policy initiatives",
+    "cloud-compute-data": "Cloud, compute, data-centre and resilience assets"
+  },
+  "record_kinds": [
+    "entity",
+    "infrastructure_asset",
+    "project",
+    "model",
+    "programme",
+    "policy",
+    "strategy",
+    "platform",
+    "standard",
+    "regulatory_requirement"
+  ],
+  "classification_rules": [
+    "A legal entity is not automatically an infrastructure asset.",
+    "A partnership or cohort announcement proves the relationship announced, not the partner's detailed operational contribution.",
+    "A policy, standard or legal requirement is not a deployed technology platform.",
+    "An AI model or application is a technology asset, not an organisation.",
+    "Operational status belongs to the asset record and must be evidenced independently from the existence of its operator or owner.",
+    "A record may participate in multiple functional layers; primary_functional_layer is a navigation default, not an exclusive identity.",
+    "Geography must distinguish headquarters or country of origin from UAE presence, UAE activity and project footprint."
+  ],
+  "records": [
+    {
+      "record_id": "entity:uae-ai-office",
+      "record_kind": "entity",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy"
+      ],
+      "classification_basis": "Federal AI strategy and programme office; institutional transition to AIDA requires explicit historical/current-status treatment.",
+      "source_record_id": "uae-ai-office"
+    },
+    {
+      "record_id": "entity:uae-ai-data-authority",
+      "record_kind": "entity",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy"
+      ],
+      "classification_basis": "Federal authority established to unify AI, data and digital-government functions.",
+      "source_record_id": "uae-ai-data-authority"
+    },
+    {
+      "record_id": "entity:ministerial-ai-council",
+      "record_kind": "entity",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy"
+      ],
+      "classification_basis": "Ministerial coordination and oversight body for AI and development.",
+      "source_record_id": "ministerial-ai-council"
+    },
+    {
+      "record_id": "entity:g42",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "capital-investment",
+        "platforms-agentic"
+      ],
+      "classification_basis": "UAE technology group with a documented builder role in Stargate UAE and FedAI cohort membership; avoid assuming every subsidiary capability belongs to the parent.",
+      "source_record_id": "g42"
+    },
+    {
+      "record_id": "entity:core42",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Sovereign cloud and AI compute capability; FedAI membership is a separate relationship from its operating role.",
+      "source_record_id": "core42"
+    },
+    {
+      "record_id": "entity:openai",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic",
+        "compute-connectivity"
+      ],
+      "classification_basis": "AI model and platform provider; Stargate UAE role is project-specific and should not be generalised to all compute operations.",
+      "source_record_id": "openai"
+    },
+    {
+      "record_id": "entity:oracle",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Cloud and enterprise technology provider; Stargate partner/operator role is project-specific.",
+      "source_record_id": "oracle"
+    },
+    {
+      "record_id": "entity:nvidia",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "models-research"
+      ],
+      "classification_basis": "Accelerated computing and AI systems supplier; distinguish hardware supply from facility operation.",
+      "source_record_id": "nvidia"
+    },
+    {
+      "record_id": "entity:cisco",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Connectivity and security technology partner for Stargate UAE.",
+      "source_record_id": "cisco"
+    },
+    {
+      "record_id": "entity:softbank",
+      "record_kind": "entity",
+      "primary_functional_layer": "capital-investment",
+      "functional_layers": [
+        "capital-investment",
+        "compute-connectivity"
+      ],
+      "classification_basis": "Strategic partner in Stargate UAE; do not infer a direct facility operating role.",
+      "source_record_id": "softbank"
+    },
+    {
+      "record_id": "entity:microsoft",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic",
+        "compute-connectivity",
+        "capital-investment"
+      ],
+      "classification_basis": "Cloud and AI provider; also named in investment partnership structures. Each role needs its own relationship evidence.",
+      "source_record_id": "microsoft"
+    },
+    {
+      "record_id": "entity:ibm",
+      "record_kind": "entity",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Enterprise AI and research collaboration capabilities; FedAI cohort membership is not evidence of a specific federal deployment.",
+      "source_record_id": "ibm"
+    },
+    {
+      "record_id": "entity:google",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic",
+        "compute-connectivity"
+      ],
+      "classification_basis": "AI and cloud technology provider; current registry directly proves FedAI cohort membership only.",
+      "source_record_id": "google"
+    },
+    {
+      "record_id": "entity:aws",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Cloud infrastructure provider; current registry directly proves FedAI cohort membership, not a particular UAE workload.",
+      "source_record_id": "aws"
+    },
+    {
+      "record_id": "entity:cohere",
+      "record_kind": "entity",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Enterprise model provider; FedAI cohort membership does not establish production deployment.",
+      "source_record_id": "cohere"
+    },
+    {
+      "record_id": "entity:tii",
+      "record_kind": "entity",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Applied research institute and developer of Falcon models; distinguish model release from production adoption.",
+      "source_record_id": "tii"
+    },
+    {
+      "record_id": "entity:atrc",
+      "record_kind": "entity",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "governance-policy"
+      ],
+      "classification_basis": "Research council associated with TII; not itself a compute operator.",
+      "source_record_id": "atrc"
+    },
+    {
+      "record_id": "entity:mbzuai",
+      "record_kind": "entity",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "adoption-workforce"
+      ],
+      "classification_basis": "AI research university with foundation-model research and named IBM collaboration.",
+      "source_record_id": "mbzuai"
+    },
+    {
+      "record_id": "entity:mgx",
+      "record_kind": "entity",
+      "primary_functional_layer": "capital-investment",
+      "functional_layers": [
+        "capital-investment",
+        "compute-connectivity",
+        "models-research"
+      ],
+      "classification_basis": "AI-focused investment platform; investment participation does not equal direct operation of portfolio infrastructure.",
+      "source_record_id": "mgx"
+    },
+    {
+      "record_id": "entity:mubadala",
+      "record_kind": "entity",
+      "primary_functional_layer": "capital-investment",
+      "functional_layers": [
+        "capital-investment",
+        "compute-connectivity"
+      ],
+      "classification_basis": "Sovereign investor with announced AI infrastructure exploration partnership; distinguish investment from operational delivery.",
+      "source_record_id": "mubadala"
+    },
+    {
+      "record_id": "entity:together-ai",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic",
+        "compute-connectivity",
+        "models-research"
+      ],
+      "classification_basis": "AI cloud and open-model platform; UAE presence and infrastructure opportunity were announced for exploration.",
+      "source_record_id": "together-ai"
+    },
+    {
+      "record_id": "entity:uae-moe",
+      "record_kind": "entity",
+      "primary_functional_layer": "adoption-workforce",
+      "functional_layers": [
+        "adoption-workforce",
+        "governance-policy"
+      ],
+      "classification_basis": "Government education authority participating in national AI upskilling.",
+      "source_record_id": "uae-moe"
+    },
+    {
+      "record_id": "entity:hbmsu",
+      "record_kind": "entity",
+      "primary_functional_layer": "adoption-workforce",
+      "functional_layers": [
+        "adoption-workforce",
+        "models-research"
+      ],
+      "classification_basis": "Education partner that designed and developed a teacher AI upskilling programme.",
+      "source_record_id": "hbmsu"
+    },
+    {
+      "record_id": "entity:eand",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "platforms-agentic"
+      ],
+      "classification_basis": "UAE telecom and digital infrastructure group; separate FedAI cohort membership from sovereign AI compute initiatives.",
+      "source_record_id": "eand"
+    },
+    {
+      "record_id": "entity:du",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity"
+      ],
+      "classification_basis": "UAE telecom operator and FedAI cohort member; specific AI infrastructure role requires additional evidence.",
+      "source_record_id": "du"
+    },
+    {
+      "record_id": "entity:moro-hub",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "UAE cloud/data-centre provider and FedAI cohort member; specific FedAI technical contribution needs evidence.",
+      "source_record_id": "moro-hub"
+    },
+    {
+      "record_id": "entity:presight",
+      "record_kind": "entity",
+      "primary_functional_layer": "adoption-workforce",
+      "functional_layers": [
+        "adoption-workforce",
+        "platforms-agentic"
+      ],
+      "classification_basis": "AI-powered analytics and enterprise/government applications; cohort membership alone does not prove specific deployments.",
+      "source_record_id": "presight"
+    },
+    {
+      "record_id": "entity:inception",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic",
+        "models-research"
+      ],
+      "classification_basis": "FedAI source names Inception42; current entity identity/name should be reconciled before changing the canonical entity record.",
+      "source_record_id": "inception"
+    },
+    {
+      "record_id": "entity:khazna",
+      "record_kind": "entity",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity"
+      ],
+      "classification_basis": "Data-centre operator; current project evidence supports a development role associated with Stargate UAE, not automatic proof of commissioned capacity.",
+      "source_record_id": "khazna"
+    },
+    {
+      "record_id": "infrastructure:riayati-numr",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-data-interoperability",
+      "functional_layers": [
+        "health-data-interoperability"
+      ],
+      "classification_basis": "National unified medical record and exchange; operational status is qualified by integration and coverage limits.",
+      "source_record_id": "riayati-numr"
+    },
+    {
+      "record_id": "infrastructure:malaffi",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-data-interoperability",
+      "functional_layers": [
+        "health-data-interoperability"
+      ],
+      "classification_basis": "Abu Dhabi health information exchange; not a claims adjudication system.",
+      "source_record_id": "malaffi"
+    },
+    {
+      "record_id": "infrastructure:nabidh",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-data-interoperability",
+      "functional_layers": [
+        "health-data-interoperability"
+      ],
+      "classification_basis": "Dubai health information exchange; standards support does not prove universal semantic interoperability.",
+      "source_record_id": "nabidh"
+    },
+    {
+      "record_id": "infrastructure:abu-dhabi-hie-standards",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-data-interoperability",
+      "functional_layers": [
+        "health-data-interoperability"
+      ],
+      "classification_basis": "Regulatory data standards; not a software platform or operating service.",
+      "source_record_id": "abu-dhabi-hie-standards"
+    },
+    {
+      "record_id": "infrastructure:riayati-eclaims",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-insurance-transactions",
+      "functional_layers": [
+        "health-insurance-transactions"
+      ],
+      "classification_basis": "Provider-payer transaction exchange; do not infer automated adjudication or settlement.",
+      "source_record_id": "riayati-eclaims"
+    },
+    {
+      "record_id": "infrastructure:shafafiya",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-insurance-transactions",
+      "functional_layers": [
+        "health-insurance-transactions"
+      ],
+      "classification_basis": "Specified claims/reporting channel; not a complete payer adjudication platform.",
+      "source_record_id": "shafafiya"
+    },
+    {
+      "record_id": "infrastructure:aani",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "payments-financial-markets",
+      "functional_layers": [
+        "payments-financial-markets"
+      ],
+      "classification_basis": "Instant payment rail; direct integration with medical reimbursement is not established.",
+      "source_record_id": "aani"
+    },
+    {
+      "record_id": "infrastructure:uaefts",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "payments-financial-markets",
+      "functional_layers": [
+        "payments-financial-markets"
+      ],
+      "classification_basis": "National funds transfer infrastructure; no direct health-insurance workflow link is established.",
+      "source_record_id": "uaefts"
+    },
+    {
+      "record_id": "infrastructure:open-finance-framework",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "payments-financial-markets",
+      "functional_layers": [
+        "payments-financial-markets"
+      ],
+      "classification_basis": "Consent/API/trust framework; not evidence of operational Open Insurance or health insurance integration.",
+      "source_record_id": "open-finance-framework"
+    },
+    {
+      "record_id": "infrastructure:uae-pass",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "digital-identity-trust",
+      "functional_layers": [
+        "digital-identity-trust"
+      ],
+      "classification_basis": "National digital identity and trust service; workflow-level integration must be evidenced separately.",
+      "source_record_id": "uae-pass"
+    },
+    {
+      "record_id": "infrastructure:aamen-adhics",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cybersecurity-privacy-governance",
+      "functional_layers": [
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Healthcare cybersecurity programme and controls; applicability is organisation- and instrument-specific.",
+      "source_record_id": "aamen-adhics"
+    },
+    {
+      "record_id": "infrastructure:health-cloud-resilience-191-2026",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cybersecurity-privacy-governance",
+      "functional_layers": [
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Healthcare cloud and backup resilience requirement; not a cloud product or provider certification.",
+      "source_record_id": "health-cloud-resilience-191-2026"
+    },
+    {
+      "record_id": "infrastructure:core42-sovereign-ai-cloud-mou",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cloud-compute-data",
+      "functional_layers": [
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Announced sovereign AI cloud collaboration; no commissioning or workloads inferred.",
+      "source_record_id": "core42-sovereign-ai-cloud-mou"
+    },
+    {
+      "record_id": "infrastructure:eand-core42-sovereign-ai-compute",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cloud-compute-data",
+      "functional_layers": [
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Announced sovereign AI compute initiative; no commissioned capacity or healthcare adoption inferred.",
+      "source_record_id": "eand-core42-sovereign-ai-compute"
+    },
+    {
+      "record_id": "infrastructure:federal-health-data-law",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cybersecurity-privacy-governance",
+      "functional_layers": [
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Federal legal framework for ICT in health; applicability must be assessed by data flow and entity.",
+      "source_record_id": "federal-health-data-law"
+    },
+    {
+      "record_id": "infrastructure:mohap-agentic-health-policy-2026",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems"
+      ],
+      "classification_basis": "National policy direction and announced AI agent; targets are ambitions, not measured production deployment.",
+      "source_record_id": "mohap-agentic-health-policy-2026"
+    },
+    {
+      "record_id": "infrastructure:malaffi-ai-physician-assistant",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems"
+      ],
+      "classification_basis": "AI-assisted clinical information retrieval integrated with Malaffi; clinical decisions remain with physicians.",
+      "source_record_id": "malaffi-ai-physician-assistant"
+    },
+    {
+      "record_id": "infrastructure:fedai",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "platforms-agentic",
+        "governance-policy"
+      ],
+      "classification_basis": "National Agentic AI platform announced by the UAE Government; classify as a platform capability, not a legal entity. Announcement does not prove every component is commissioned.",
+      "source_record_id": "fedai"
+    },
+    {
+      "record_id": "entity:saal",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "saal"
+    },
+    {
+      "record_id": "entity:open-innovation",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "open-innovation"
+    },
+    {
+      "record_id": "entity:arabic-ai",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; no specific technical role or capability inferred.",
+      "source_record_id": "arabic-ai"
+    },
+    {
+      "record_id": "entity:edc",
+      "record_kind": "entity",
+      "primary_functional_layer": "platforms-agentic",
+      "functional_layers": [
+        "platforms-agentic"
+      ],
+      "classification_basis": "First-cohort membership only; canonical identity and technical role remain unresolved.",
+      "source_record_id": "edc"
+    },
+    {
+      "record_id": "infrastructure:du-national-hyperai",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "platforms-agentic",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Operator-announced sovereign inference and agentic platform; operational availability is operator-reported, not independently verified.",
+      "source_record_id": "du-national-hyperai"
+    },
+    {
+      "record_id": "infrastructure:du-national-hypercloud",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cloud-compute-data",
+      "functional_layers": [
+        "cloud-compute-data",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Operator-described sovereign cloud platform underlying National HyperAI.",
+      "source_record_id": "du-national-hypercloud"
+    },
+    {
+      "record_id": "infrastructure:du-data-centre-footprint",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Aggregate portfolio of five live sites reported by du; individual facilities not identified in the source.",
+      "source_record_id": "du-data-centre-footprint"
+    },
+    {
+      "record_id": "infrastructure:khazna-uae-data-centre-portfolio",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "compute-connectivity",
+      "functional_layers": [
+        "compute-connectivity",
+        "cloud-compute-data"
+      ],
+      "classification_basis": "Aggregate portfolio-level record based on Khazna's official website; capacity and site counts remain operator-reported.",
+      "source_record_id": "khazna-uae-data-centre-portfolio"
+    }
+  ]
+}

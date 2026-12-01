@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "accessed_on": "2026-11-30",
+  "accessed_on": "2026-12-01",
   "sources": [
     {
       "id": "mohap-riayati-numr",
@@ -158,6 +158,35 @@
       "supports": "WAM reports integration into Malaffi and availability to all physicians in Abu Dhabi; identifies Ossi, M42, ADHDS, UAE-hosted Azure infrastructure, approved access controls and continuing evaluation.",
       "publication_date": "2026-11-10",
       "accessed_on": "2026-11-30"
+    },
+    {
+      "id": "du-national-hyperai",
+      "url": "https://www.du.ae/about/media-centre/newsdetail/du-launches-national-hyperai-to-power-sovereign-ai",
+      "publisher": "du",
+      "title": "du launches National HyperAI to power sovereign AI inference and agentic transformation across the UAE",
+      "source_type": "official_company",
+      "publication_date": "2026-11-16",
+      "supports": "Operator announcement describing National HyperAI, National Hypercloud dependency, GPUaaS, MaaS, agentic workflows, NVIDIA bare-metal GPU compute and five live UAE data centres; figures and service availability are company-reported.",
+      "accessed_on": "2026-12-01"
+    },
+    {
+      "id": "khazna-portfolio",
+      "url": "https://khaznadatacenters.com/",
+      "publisher": "Khazna Data Centers",
+      "title": "Khazna Data Centers — official company homepage and portfolio overview",
+      "source_type": "official_company",
+      "supports": "Company-reported portfolio figures: 30 live data centres, six ongoing projects and 673 MW capacity across the UAE portfolio; not independent facility-level verification.",
+      "accessed_on": "2026-12-01"
+    },
+    {
+      "id": "fedai-platform",
+      "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/",
+      "publisher": "Dubai Protocol Department / UAE Government",
+      "title": "First cohort of partners in the National Agentic AI Technology Ecosystem (FedAI)",
+      "source_type": "official_government",
+      "publication_date": "2026-11-27",
+      "supports": "FedAI launch, shared platform purpose, sovereign hosting and National AI Gateway; confirms first cohort membership of 17 named partners, but does not allocate detailed technical roles to each partner.",
+      "accessed_on": "2026-12-01"
     }
   ]
 }
