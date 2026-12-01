@@ -438,24 +438,6 @@
       "notes": "Source supports the specific description; no broader role inferred."
     },
     {
-      "id": "fedai",
-      "name": "National Agentic AI Technology Ecosystem (FedAI)",
-      "type": "national_programme",
-      "geography": {
-        "country": "United Arab Emirates",
-        "location": "Federal"
-      },
-      "primary_radar": "platforms-agentic-systems",
-      "description": "Unified national platform announced for federal Agentic AI development and adoption.",
-      "evidence_status": "verified",
-      "sources": [
-        {
-          "url": "https://pddportalstg.dubai.gov.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
-        }
-      ],
-      "notes": "Source supports the specific description; no broader role inferred."
-    },
-    {
       "id": "eand",
       "name": "e&",
       "type": "company",
