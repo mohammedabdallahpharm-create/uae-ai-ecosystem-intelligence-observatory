@@ -43,12 +43,13 @@ The v0.1 baseline is a historical first research cut, not a complete census of t
 
 ## Latest audited registry snapshot — 1 December 2026
 
-- 33 entity records (including two provisional FedAI partner identities under review)
-- 22 infrastructure/platform assets
-- 14 entity-to-record relationships
-- 28 entity-to-infrastructure or infrastructure-to-infrastructure relationships, including 17 verified FedAI first-cohort membership links
+- 37 entity records (including four healthcare-sector regulators/operators added in the 7 December expansion)
+- 24 infrastructure/platform assets, including eClaimLink and Ossi
+- 16 entity-to-record relationships
+- 34 entity-to-infrastructure or infrastructure-to-infrastructure relationships, including 17 verified FedAI first-cohort membership links
+- 30 infrastructure source records
 
-See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current registry, not a complete census of the UAE ecosystem.
+See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md) and [the healthcare and agentic infrastructure expansion](docs/healthcare-agentic-map-expansion-2026-12-07.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current research registry, not a complete census of the UAE ecosystem.
 
 ## Local development
 
@@ -63,8 +64,9 @@ npm run build
 - `src/App.tsx` — interactive observatory interface
 - `src/data/` — application data copied from the canonical research registries
 - `data/registry/` — canonical entity, signal, relationship and impact records
-- `data/infrastructure/` — infrastructure layers, assets and source index
+- `data/infrastructure/` — infrastructure layers, assets, relationships and source index
 - `docs/healthcare-agentic-ecosystem-thesis.md` — cross-sector healthcare and agentic AI research thesis
+- `docs/healthcare-agentic-map-expansion-2026-12-07.md` — evidence-backed healthcare infrastructure map expansion
 - `docs/` — methodology and research notes
 
 The canonical research records remain in `data/`. The application copies under `src/data/` are the build-time interface data source and should be refreshed when the registries change.
