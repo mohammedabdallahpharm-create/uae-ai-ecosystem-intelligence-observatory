@@ -622,6 +622,150 @@
         }
       ],
       "notes": "The cohort announcement lists the acronym EDC but does not expand it. Retain as a provisional named participant until canonical identity is independently resolved."
+    },
+    {
+      "id": "department-of-health-abu-dhabi",
+      "name": "Department of Health — Abu Dhabi (DoH)",
+      "type": "government_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Regulator of Abu Dhabi's healthcare sector; sets health-system strategy and regulatory frameworks, including service scope, premiums and reimbursement rates.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/about"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ],
+      "notes": "Regulatory and strategic role only; individual operational responsibilities are recorded separately where evidenced."
+    },
+    {
+      "id": "dubai-health-authority",
+      "name": "Dubai Health Authority (DHA)",
+      "type": "government_body",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Dubai"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Regulator governing Dubai's healthcare sector, including health insurance, licensing, health policy and oversight of public and private healthcare delivery.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.dha.gov.ae/en/AboutUs"
+        },
+        {
+          "url": "https://www.eclaimlink.ae/about.aspx/default.aspx"
+        }
+      ],
+      "notes": "DHA's regulatory mandate is distinct from the technical implementation and operation of individual platforms."
+    },
+    {
+      "id": "abu-dhabi-health-data-services",
+      "name": "Abu Dhabi Health Data Services (ADHDS)",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "industry-adoption-transformation",
+      "description": "M42 digital-health company and public-private partner with DoH that operates Malaffi, Abu Dhabi's health information exchange.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        },
+        {
+          "url": "https://m42.ae/what-we-do/digital-health-solutions/"
+        }
+      ],
+      "notes": "Operator role is evidenced for Malaffi; do not infer ownership of all data exchanged through the platform."
+    },
+    {
+      "id": "m42",
+      "name": "M42",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "industry-adoption-transformation",
+      "description": "Abu Dhabi-headquartered global healthcare group combining clinical services, digital health, AI and genomics; launched the Ossi multi-agent AI Clinical Platform.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://m42.ae/who-we-are/about-m42/"
+        },
+        {
+          "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/"
+        }
+      ],
+      "notes": "Distinguish M42's group-level capabilities from the specific operating roles of its companies and platforms."
+    },
+    {
+      "id": "central-bank-uae",
+      "name": "Central Bank of the UAE (CBUAE)",
+      "type": "central_bank",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "payments-financial-markets",
+      "description": "Central bank that leads the establishment, development, operation and oversight of UAE payment systems, and owns, hosts and manages UAEFTS.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/"
+        },
+        {
+          "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/uae-fund-transfer-system-uaefts"
+        }
+      ],
+      "notes": "The recorded role is limited to payment-system governance and UAEFTS ownership/operation; no healthcare-claims settlement integration is inferred."
+    },
+    {
+      "id": "al-etihad-payments",
+      "name": "Al Etihad Payments (AEP)",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "payments-financial-markets",
+      "description": "CBUAE subsidiary that launched Aani, the UAE instant-payments platform, and is responsible for day-to-day operation of payment infrastructure systems.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae"
+        },
+        {
+          "url": "https://centralbank.ae/media/3hvhkdfs/cbuae-financial-stability-report-2023_a4_e.pdf"
+        }
+      ],
+      "notes": "AEP's payment-system role is documented; no link to health-insurance claims processing or provider reimbursement is established."
+    },
+    {
+      "id": "national-ai-strategy-2031",
+      "name": "UAE National Strategy for Artificial Intelligence 2031",
+      "type": "national_strategy",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Federal strategy framework for developing and adopting artificial intelligence across priority sectors through 2031.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/strategy/"
+        }
+      ],
+      "notes": "The strategy is a policy framework and should not be interpreted as proof that every listed initiative or target has been implemented."
     }
   ]
 }

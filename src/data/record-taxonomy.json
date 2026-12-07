@@ -624,6 +624,145 @@
       ],
       "classification_basis": "Aggregate portfolio-level record based on Khazna's official website; capacity and site counts remain operator-reported.",
       "source_record_id": "khazna-uae-data-centre-portfolio"
+    },
+    {
+      "record_id": "entity:department-of-health-abu-dhabi",
+      "record_kind": "entity",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy",
+        "health-data-interoperability",
+        "health-insurance-transactions",
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Emirate healthcare regulator with documented authority over health-system strategy, regulation and reimbursement.",
+      "source_record_id": "department-of-health-abu-dhabi"
+    },
+    {
+      "record_id": "entity:dubai-health-authority",
+      "record_kind": "entity",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy",
+        "health-data-interoperability",
+        "health-insurance-transactions",
+        "cybersecurity-privacy-governance"
+      ],
+      "classification_basis": "Dubai healthcare and health-insurance regulator with documented oversight of the eClaimLink project.",
+      "source_record_id": "dubai-health-authority"
+    },
+    {
+      "record_id": "entity:abu-dhabi-health-data-services",
+      "record_kind": "entity",
+      "primary_functional_layer": "health-data-interoperability",
+      "functional_layers": [
+        "health-data-interoperability",
+        "connectivity-integration",
+        "ai-agentic-systems"
+      ],
+      "classification_basis": "M42 digital-health company and documented operator of the Malaffi health information exchange.",
+      "source_record_id": "abu-dhabi-health-data-services"
+    },
+    {
+      "record_id": "entity:m42",
+      "record_kind": "entity",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "platforms-agentic",
+        "health-data-interoperability",
+        "adoption-workforce"
+      ],
+      "classification_basis": "Abu Dhabi-headquartered healthcare group with documented AI clinical platform and digital-health operations.",
+      "source_record_id": "m42"
+    },
+    {
+      "record_id": "infrastructure:eclaimlink",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "health-insurance-transactions",
+      "functional_layers": [
+        "health-insurance-transactions",
+        "connectivity-integration"
+      ],
+      "classification_basis": "Dubai's operational electronic health-insurance transaction exchange for payer-provider workflows.",
+      "source_record_id": "eclaimlink"
+    },
+    {
+      "record_id": "infrastructure:ossi",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "ai-agentic-systems",
+      "functional_layers": [
+        "ai-agentic-systems",
+        "health-data-interoperability"
+      ],
+      "classification_basis": "M42's announced and activated multi-agent clinical platform with documented EMR integration and human review.",
+      "source_record_id": "ossi"
+    },
+    {
+      "record_id": "entity:central-bank-uae",
+      "record_kind": "entity",
+      "primary_functional_layer": "payments-financial-markets",
+      "functional_layers": [
+        "payments-financial-markets",
+        "governance-policy"
+      ],
+      "classification_basis": "Federal central bank with documented payment-system leadership and ownership, hosting and management of UAEFTS.",
+      "source_record_id": "central-bank-uae"
+    },
+    {
+      "record_id": "entity:al-etihad-payments",
+      "record_kind": "entity",
+      "primary_functional_layer": "payments-financial-markets",
+      "functional_layers": [
+        "payments-financial-markets"
+      ],
+      "classification_basis": "CBUAE subsidiary with documented launch and operation role for the Aani instant-payments platform.",
+      "source_record_id": "al-etihad-payments"
+    },
+    {
+      "record_id": "entity:national-ai-strategy-2031",
+      "record_kind": "strategy",
+      "primary_functional_layer": "governance-policy",
+      "functional_layers": [
+        "governance-policy",
+        "ai-agentic-systems"
+      ],
+      "classification_basis": "Federal AI strategy framework through 2031; policy existence is not evidence of implementation of every target.",
+      "source_record_id": "national-ai-strategy-2031"
+    },
+    {
+      "record_id": "infrastructure:abu-dhabi-standard-provider-contract",
+      "record_kind": "regulatory_requirement",
+      "primary_functional_layer": "health-insurance-transactions",
+      "functional_layers": [
+        "health-insurance-transactions",
+        "governance-policy"
+      ],
+      "classification_basis": "DoH-updated standard contract framework governing insurer-provider contractual terms in Abu Dhabi.",
+      "source_record_id": "abu-dhabi-standard-provider-contract"
+    },
+    {
+      "record_id": "infrastructure:stargate-uae",
+      "record_kind": "infrastructure_asset",
+      "primary_functional_layer": "cloud-compute-data",
+      "functional_layers": [
+        "cloud-compute-data",
+        "compute-connectivity",
+        "platforms-agentic"
+      ],
+      "classification_basis": "Announced large-scale UAE AI compute cluster; its announced status must not be presented as fully commissioned capacity.",
+      "source_record_id": "stargate-uae"
+    },
+    {
+      "record_id": "infrastructure:falcon-perception",
+      "record_kind": "model",
+      "primary_functional_layer": "models-research",
+      "functional_layers": [
+        "models-research",
+        "ai-agentic-systems"
+      ],
+      "classification_basis": "TII-announced AI perception model; no commercial deployment or downstream production integration inferred.",
+      "source_record_id": "falcon-perception"
     }
   ]
 }

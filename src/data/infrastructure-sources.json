@@ -187,6 +187,142 @@
       "publication_date": "2026-11-27",
       "supports": "FedAI launch, shared platform purpose, sovereign hosting and National AI Gateway; confirms first cohort membership of 17 named partners, but does not allocate detailed technical roles to each partner.",
       "accessed_on": "2026-12-01"
+    },
+    {
+      "id": "dha-about",
+      "url": "https://www.dha.gov.ae/en/AboutUs",
+      "publisher": "Dubai Health Authority",
+      "title": "About DHA",
+      "source_type": "official_regulator",
+      "supports": "DHA's mandate to regulate and govern Dubai's healthcare sector, including health insurance, and its stated use of health data and AI.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "eclaimlink-about",
+      "url": "https://www.eclaimlink.ae/about.aspx/default.aspx",
+      "publisher": "eClaimLink / Dubai Health Authority",
+      "title": "About eClaimLink",
+      "source_type": "official_platform",
+      "supports": "eClaimLink is DHA's eClaim project, implemented in partnership with Dimensions Healthcare, intended to standardise healthcare data exchange and facilitate clinical and financial information exchange among payers, providers, patients and authorities.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "eclaimlink-portal-updates",
+      "url": "https://www.eclaimlink.ae/",
+      "publisher": "eClaimLink / Dubai Health Authority",
+      "title": "eClaimLink portal and standard data-set updates",
+      "source_type": "official_platform",
+      "supports": "The portal is active and publishes standard data-set updates; the homepage displayed clinician and facility list updates dated 7 December 2026 when reviewed. This supports current portal activity, not the production status of every module.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "dha-eclaimlink-investment-guide",
+      "url": "https://www.dha.gov.ae/uploads/122024/Dubai%20Health%20Investment%20Guide20241247378.pdf",
+      "publisher": "Dubai Health Authority",
+      "title": "Dubai Health Investment Guide 2024 — eClaimLink programme",
+      "source_type": "official_regulator",
+      "supports": "DHA's description of the Dubai Health Post Office/eClaimLink ecosystem, including eClaims, ePrescription, eAuthorisation, eEligibility and eReferral, and exchange among providers, payers, patients, authorities and external systems. Published transaction metrics are historical 2022 figures.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-about",
+      "url": "https://www.doh.gov.ae/en/about",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "About the Department of Health — Abu Dhabi",
+      "source_type": "official_regulator",
+      "supports": "DoH's regulatory mandate, health-system strategy, oversight of service scope, premiums and reimbursement rates in Abu Dhabi.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "m42-about",
+      "url": "https://m42.ae/who-we-are/about-m42/",
+      "publisher": "M42",
+      "title": "About M42",
+      "source_type": "official_company",
+      "supports": "M42's Abu Dhabi headquarters, healthcare and technology scope, and its operation of Abu Dhabi Health Data Services (ADHDS).",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "m42-ossi-launch",
+      "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/",
+      "publisher": "M42",
+      "title": "M42 launches Ossi multi-agent AI Clinical Platform",
+      "source_type": "official_company",
+      "publication_date": "2026-10-22",
+      "supports": "M42's launch of Ossi as a multi-agent AI Clinical Platform, its four initial agents, Azure infrastructure, HL7/FHIR or custom API integration, and activation across seven M42 facilities in the UAE and Bahrain.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "m42-ossi-product",
+      "url": "https://m42.ae/what-we-do/digital-health-solutions/ossi/",
+      "publisher": "M42",
+      "title": "OSSI — Ambient AI Clinical Assistant Platform",
+      "source_type": "official_company",
+      "supports": "OSSI's clinical assistant functions, coding suggestions, EMR integration, structured documentation and clinician review/approval before generated documentation enters the EMR.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-malaffi-operator",
+      "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Malaffi — Abu Dhabi Health Information Exchange",
+      "source_type": "official_regulator",
+      "supports": "Malaffi as a DoH strategic initiative, ADHDS as its operator and M42 company, and its stated integration with Riayati and NABIDH.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "m42-digital-health-solutions",
+      "url": "https://m42.ae/what-we-do/digital-health-solutions/",
+      "publisher": "M42",
+      "title": "M42 Digital Health Solutions",
+      "source_type": "official_company",
+      "supports": "ADHDS's establishment as a public-private partnership with DoH to build and operate Malaffi, and its digital health role within M42.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-circular-2024-180",
+      "url": "https://www.doh.gov.ae/-/media/B09991ACED644F189592A95C9D7785F1.ashx",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Circular No. 2024/180 — Update of Standard Provider Contract",
+      "source_type": "official_regulator",
+      "supports": "DoH updated the Standard Provider Contract and stated that the updated contract applies to services rendered from 1 January 2025; the circular is addressed to providers, health insurance companies and DoH-licensed TPAs.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-standard-provider-contract",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Circulars/2024/180--2024.ashx",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Standard Provider Contract",
+      "source_type": "official_regulator",
+      "supports": "The published template defines the agreement between an insurance company and a healthcare provider, including the provider's payment terms and obligations; it does not establish that every TPA is a party to every provider contract.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "abudhabi-stargate-uae",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/",
+      "publisher": "Abu Dhabi Media Office",
+      "title": "Global Tech Alliance Launches Stargate UAE",
+      "source_type": "official_government",
+      "supports": "Announcement of the Stargate UAE AI infrastructure cluster and named alliance participants, including G42 and international technology partners.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "openai-stargate-uae",
+      "url": "https://openai.com/index/introducing-stargate-uae/",
+      "publisher": "OpenAI",
+      "title": "Introducing Stargate UAE",
+      "source_type": "official_company",
+      "supports": "OpenAI's announcement of its Stargate UAE partnership and the announced UAE AI infrastructure initiative.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "tii-falcon-perception",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/",
+      "publisher": "Abu Dhabi Media Office",
+      "title": "Technology Innovation Institute Launches Falcon Perception",
+      "source_type": "official_government",
+      "supports": "TII's announcement of Falcon Perception and its intended machine perception capabilities.",
+      "accessed_on": "2026-12-07"
     }
   ]
 }
