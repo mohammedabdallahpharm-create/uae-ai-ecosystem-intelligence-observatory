@@ -48,7 +48,25 @@ Each entity has a dedicated registry record and a functional-layer taxonomy entr
 7. M42 identifies ADHDS as one of its group companies.
 8. DoH and ADHDS are identified as public-private partners for building and operating Malaffi.
 
-The infrastructure relationship registry now contains 34 records; the entity relationship registry contains 16 records.
+The infrastructure relationship registry now contains 39 records; the entity relationship registry contains 16 records.
+
+## Additional payer, provider-contract and payment-system links — 7 December 2026
+
+- Added **Central Bank of the UAE (CBUAE)** and **Al Etihad Payments (AEP)** as institutional entities, using CBUAE's own descriptions of its payment-system mandate and AEP's subsidiary/operator role.
+- Linked CBUAE to **UAEFTS** as owner, host and manager, consistent with the official UAEFTS page.
+- Linked AEP to **Aani** as the instant-payment platform operator. Aani's documented participants are licensed financial institutions and payment service providers.
+- Added **Abu Dhabi Standard Provider Contract (SPC)** as a regulatory-framework asset and linked DoH as the issuer of the updated framework under Circular 2024/180.
+- Updated Aani and UAEFTS operator references to the named entity records and added the corresponding official sources to the canonical source registry.
+
+**Critical boundary:** These additions document the institutional and technical payment infrastructure. They do not establish that Aani or UAEFTS is integrated with health-insurance claim adjudication, provider reimbursement, or payer-provider settlement. The SPC template is an agreement between an insurance company and a provider; the circular is addressed to providers, insurers and DoH-licensed TPAs, which does not mean every TPA is a party to every provider contract.
+
+## Validation update
+
+- Canonical and application copies match for entities, infrastructure assets, infrastructure sources and infrastructure relationships.
+- No duplicate IDs were found in the updated entity, asset or infrastructure-relationship registries.
+- All 39 infrastructure relationships have valid entity/asset endpoints.
+- Aani and UAEFTS operator entity references resolve to the new entity records.
+- The 16-record entity relationship registry still contains eight target IDs that do not yet resolve to an entity or asset record. These remain explicit graph-integrity work items; they have not been papered over with inferred nodes.
 
 ## Important distinctions preserved
 
@@ -62,11 +80,11 @@ No direct production integration is asserted between eClaimLink, Shafafiya, Riay
 
 ## Registry snapshot after expansion
 
-- 37 entities
-- 24 infrastructure/platform assets
-- 30 infrastructure sources
+- 39 entities
+- 25 infrastructure/platform assets
+- 32 infrastructure sources
 - 16 entity relationship records
-- 34 infrastructure relationship records
+- 39 infrastructure relationship records
 - 61 functional taxonomy records
 
 These are registry counts, not a complete census of UAE healthcare or AI infrastructure.
