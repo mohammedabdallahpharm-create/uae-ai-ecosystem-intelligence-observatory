@@ -489,10 +489,16 @@
       "relationship_type": "provides_data_exchange_service",
       "evidence_status": "verified",
       "confidence": "high",
-      "evidence_note": "DoH describes Shafafiya Post Office as the data-exchange software system and states that DoH provides web services for healthcare partners to exchange information securely. This records the service role; it does not imply that every insurer, TPA, or provider has the same transaction scope.",
+      "evidence_note": "DoH describes Shafafiya Post Office as the data-exchange software system and states that DoH provides web services for healthcare partners to exchange information securely. This records the service role; it does not imply that every insurer, TPA, or provider has the same transaction scope. Shafafiya's transaction-pair rule further specifies that if a TPA receives a provider's ClaimSubmission, that same TPA (not the insurer) must send the RemittanceAdvice to the provider. This is a documented workflow rule; the current graph does not yet model individual provider, insurer, or TPA participants.",
       "sources": [
         {
           "url": "https://www.doh.gov.ae/en/Shafafiya"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-sender-id"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-receiver-id"
         }
       ]
     },
