@@ -826,7 +826,7 @@
       "name": "Falcon Perception",
       "layer_id": "ai-agentic-systems",
       "asset_type": "multimodal_ai_model",
-      "operator_entity_id": "tii",
+      "operator_entity_id": null,
       "sector_scope": [
         "ai_research",
         "cross_sector"
