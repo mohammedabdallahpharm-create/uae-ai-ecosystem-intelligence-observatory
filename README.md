@@ -10,6 +10,7 @@ The application provides:
 - **Ecosystem map:** interactive entity and signal nodes, with documented relationships and evidence detail panels.
 - **Signal registry:** dated developments with source links and validation notes.
 - **Infrastructure lens:** eight cross-sector layers and an evidence-labelled registry of healthcare, insurance, financial, identity, cloud, security and AI infrastructure assets.
+- **Relationship Intelligence:** inspect the institutional, operational, technical, partnership and transaction dimensions of documented links, with explicit evidence boundaries and agent-interpretation safeguards.
 - **Seven research radars:** browse the ecosystem through the seven research lenses.
 - **Cross-Radar Intelligence:** impact hypotheses linked to signals, clearly distinguished from established facts.
 - **English / Arabic interface:** language toggle with RTL layout.
@@ -52,7 +53,7 @@ The v0.1 baseline is a historical first research cut, not a complete census of t
 
 All 39 infrastructure relationship endpoints and all 16 entity-relationship endpoints resolve to registered entities or assets. Two entities remain unconnected because no sufficiently specific relationship is documented yet.
 
-See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md) and [the healthcare and agentic infrastructure expansion](docs/healthcare-agentic-map-expansion-2026-12-07.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current research registry, not a complete census of the UAE ecosystem.
+See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md), [the healthcare and agentic infrastructure expansion](docs/healthcare-agentic-map-expansion-2026-12-07.md), and [the Relationship Intelligence Layer methodology](docs/relationship-intelligence-layer-2026-12-07.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current research registry, not a complete census of the UAE ecosystem.
 
 ## Local development
 
