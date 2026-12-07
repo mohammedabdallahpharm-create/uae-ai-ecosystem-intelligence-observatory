@@ -45,7 +45,7 @@ The v0.1 baseline is a historical first research cut, not a complete census of t
 
 - 40 entity records
 - 27 infrastructure/platform assets
-- 16 entity-to-record relationships
+- 17 entity-to-record relationships
 - 39 entity-to-infrastructure or infrastructure-to-infrastructure relationships
 - 35 infrastructure source records
 - 67 functional taxonomy records
