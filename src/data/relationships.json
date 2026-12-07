@@ -209,6 +209,19 @@
           "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
         }
       ]
+    },
+    {
+      "id": "rel-017",
+      "source_entity_id": "central-bank-uae",
+      "target_record_id": "al-etihad-payments",
+      "relationship_type": "subsidiary",
+      "evidence_note": "CBUAE's Aani launch announcement identifies Al Etihad Payments as a subsidiary of the Central Bank of the UAE. This records the institutional relationship and does not imply that CBUAE directly operates every AEP platform.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae"
+        }
+      ]
     }
   ]
 }
