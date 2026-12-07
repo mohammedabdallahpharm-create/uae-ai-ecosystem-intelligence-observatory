@@ -748,6 +748,24 @@
         }
       ],
       "notes": "AEP's payment-system role is documented; no link to health-insurance claims processing or provider reimbursement is established."
+    },
+    {
+      "id": "national-ai-strategy-2031",
+      "name": "UAE National Strategy for Artificial Intelligence 2031",
+      "type": "national_strategy",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "government-strategy-policy",
+      "description": "Federal strategy framework for developing and adopting artificial intelligence across priority sectors through 2031.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://ai.gov.ae/strategy/"
+        }
+      ],
+      "notes": "The strategy is a policy framework and should not be interpreted as proof that every listed initiative or target has been implemented."
     }
   ]
 }
