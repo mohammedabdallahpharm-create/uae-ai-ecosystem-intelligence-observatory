@@ -481,6 +481,37 @@
           "url": "https://www.eclaimlink.ae/about.aspx/default.aspx"
         }
       ]
+    },
+    {
+      "id": "infra-rel-035",
+      "source_node_id": "entity:department-of-health-abu-dhabi",
+      "target_node_id": "infrastructure:shafafiya",
+      "relationship_type": "provides_data_exchange_service",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH describes Shafafiya Post Office as the data-exchange software system and states that DoH provides web services for healthcare partners to exchange information securely. This records the service role; it does not imply that every insurer, TPA, or provider has the same transaction scope.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/Shafafiya"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-036",
+      "source_node_id": "entity:department-of-health-abu-dhabi",
+      "target_node_id": "infrastructure:shafafiya",
+      "relationship_type": "defines_data_exchange_standards",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH states that Shafafiya publishes the standards, data dictionary, and technical specifications governing electronic transactions between Abu Dhabi healthcare entities. The relationship concerns standards governance, not ownership of all exchanged data.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/Shafafiya"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/Shafafiya/standards/standards-policies"
+        }
+      ]
     }
   ]
 }
