@@ -58,7 +58,7 @@
       "name": "Malaffi",
       "layer_id": "health-data-interoperability",
       "asset_type": "emirate_health_information_exchange",
-      "operator_entity_id": null,
+      "operator_entity_id": "abu-dhabi-health-data-services",
       "sector_scope": [
         "healthcare"
       ],
@@ -729,7 +729,7 @@
       "name": "OSSI — M42 Multi-Agent AI Clinical Platform",
       "layer_id": "ai-agentic-systems",
       "asset_type": "multi_agent_ai_clinical_platform",
-      "operator_entity_id": null,
+      "operator_entity_id": "m42",
       "sector_scope": [
         "healthcare"
       ],
