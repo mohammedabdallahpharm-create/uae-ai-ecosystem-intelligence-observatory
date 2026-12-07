@@ -394,6 +394,93 @@
           "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
         }
       ]
+    },
+    {
+      "id": "infra-rel-029",
+      "source_node_id": "entity:department-of-health-abu-dhabi",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "regulates",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH identifies itself as the healthcare-sector regulator in Abu Dhabi and describes Malaffi as a key strategic initiative of the department. ADHDS, not DoH, is identified as the platform operator.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/about"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-030",
+      "source_node_id": "entity:abu-dhabi-health-data-services",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "operates_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH identifies ADHDS as the operator of Malaffi. This records the platform operating role and does not imply ownership of all exchanged health data.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-031",
+      "source_node_id": "entity:m42",
+      "target_node_id": "infrastructure:ossi",
+      "relationship_type": "develops_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "M42 announced Ossi as its next-generation multi-agent AI Clinical Platform and reported activation across seven facilities in the UAE and Bahrain.",
+      "sources": [
+        {
+          "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-032",
+      "source_node_id": "entity:microsoft",
+      "target_node_id": "infrastructure:ossi",
+      "relationship_type": "hosting_infrastructure",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "M42 states that Ossi is built on and powered by Microsoft Azure cloud and AI infrastructure. This is a platform-level hosting/technology dependency, not evidence that all M42 health data is hosted on Azure.",
+      "sources": [
+        {
+          "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-033",
+      "source_node_id": "infrastructure:ossi",
+      "target_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "relationship_type": "powers_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports that the AI-powered physician assistant integrated into Malaffi is powered by Ossi. This connects the named Ossi platform to the specific Malaffi assistant use case, not to all Malaffi functions.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-034",
+      "source_node_id": "entity:dubai-health-authority",
+      "target_node_id": "infrastructure:eclaimlink",
+      "relationship_type": "platform_relationship",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The eClaimLink About Us page identifies the platform as the eClaim project of DHA. The relationship records the platform's institutional association with DHA; it does not imply that DHA itself adjudicates every payer claim.",
+      "sources": [
+        {
+          "url": "https://www.eclaimlink.ae/about.aspx/default.aspx"
+        }
+      ]
     }
   ]
 }
