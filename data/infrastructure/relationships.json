@@ -518,6 +518,54 @@
           "url": "https://www.doh.gov.ae/en/Shafafiya/standards/standards-policies"
         }
       ]
+    },
+    {
+      "id": "infra-rel-037",
+      "source_node_id": "entity:department-of-health-abu-dhabi",
+      "target_node_id": "infrastructure:abu-dhabi-standard-provider-contract",
+      "relationship_type": "issues_regulatory_contract_framework",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH Circular 2024/180 updates the Standard Provider Contract and states that the updated contract applies to services rendered from 1 January 2025. The circular is addressed to providers, health insurance companies and DoH-licensed TPAs; the published contract template defines the agreement between an insurance company and a provider.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/-/media/B09991ACED644F189592A95C9D7785F1.ashx"
+        },
+        {
+          "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Circulars/2024/180--2024.ashx"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-038",
+      "source_node_id": "entity:central-bank-uae",
+      "target_node_id": "infrastructure:uaefts",
+      "relationship_type": "owns_hosts_and_manages",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "CBUAE states that UAEFTS is the UAE real-time gross settlement system owned, hosted and managed by the Central Bank. Its described function is transfers between banks and financial institutions through their CBUAE accounts; no healthcare payer/provider settlement integration is documented here.",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/uae-fund-transfer-system-uaefts"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-039",
+      "source_node_id": "entity:al-etihad-payments",
+      "target_node_id": "infrastructure:aani",
+      "relationship_type": "operates_instant_payment_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "CBUAE's Aani launch announcement identifies Al Etihad Payments as the CBUAE subsidiary that launched and operates the instant-payments platform. Aani serves participating licensed financial institutions and payment service providers; this is not evidence of integration with medical claims reimbursement.",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae"
+        },
+        {
+          "url": "https://centralbank.ae/media/eccjvuib/al-etihad-payments-launches-aani-a-instant-payments-platform-for-digital-transactions-in-the-uae-en.pdf"
+        }
+      ]
     }
   ]
 }
