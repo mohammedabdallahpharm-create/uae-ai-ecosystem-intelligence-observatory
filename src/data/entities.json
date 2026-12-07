@@ -706,6 +706,48 @@
         }
       ],
       "notes": "Distinguish M42's group-level capabilities from the specific operating roles of its companies and platforms."
+    },
+    {
+      "id": "central-bank-uae",
+      "name": "Central Bank of the UAE (CBUAE)",
+      "type": "central_bank",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Federal"
+      },
+      "primary_radar": "payments-financial-markets",
+      "description": "Central bank that leads the establishment, development, operation and oversight of UAE payment systems, and owns, hosts and manages UAEFTS.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/"
+        },
+        {
+          "url": "https://centralbank.ae/en/our-operations/payments-and-settlements/uae-fund-transfer-system-uaefts"
+        }
+      ],
+      "notes": "The recorded role is limited to payment-system governance and UAEFTS ownership/operation; no healthcare-claims settlement integration is inferred."
+    },
+    {
+      "id": "al-etihad-payments",
+      "name": "Al Etihad Payments (AEP)",
+      "type": "company",
+      "geography": {
+        "country": "United Arab Emirates",
+        "location": "Abu Dhabi"
+      },
+      "primary_radar": "payments-financial-markets",
+      "description": "CBUAE subsidiary that launched Aani, the UAE instant-payments platform, and is responsible for day-to-day operation of payment infrastructure systems.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://centralbank.ae/en/news-and-publications/news-and-insights/press-release/al-etihad-payments-launches-aani-an-instant-payments-platform-for-digital-transactions-in-the-uae"
+        },
+        {
+          "url": "https://centralbank.ae/media/3hvhkdfs/cbuae-financial-stability-report-2023_a4_e.pdf"
+        }
+      ],
+      "notes": "AEP's payment-system role is documented; no link to health-insurance claims processing or provider reimbursement is established."
     }
   ]
 }
