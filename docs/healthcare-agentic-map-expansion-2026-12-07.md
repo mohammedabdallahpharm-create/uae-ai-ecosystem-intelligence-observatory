@@ -66,7 +66,7 @@ The infrastructure relationship registry now contains 39 records; the entity rel
 - No duplicate IDs were found in the updated entity, asset or infrastructure-relationship registries.
 - All 39 infrastructure relationships have valid entity/asset endpoints.
 - Aani and UAEFTS operator entity references resolve to the new entity records.
-- The eight previously unresolved target IDs in the entity relationship registry now resolve to evidence-backed records for Stargate UAE, Falcon Perception and the UAE National AI Strategy 2031. Two entities (AIDA and the Ministerial Council for AI and Development) remain without documented graph relationships; they are intentionally left unconnected rather than assigned speculative edges.
+- The eight previously unresolved target IDs in the entity relationship registry now resolve to evidence-backed records for Stargate UAE, Falcon Perception and the UAE National AI Strategy 2031. A further CBUAE-to-AEP subsidiary relationship is now recorded. Two entities (AIDA and the Ministerial Council for AI and Development) remain without documented graph relationships; they are intentionally left unconnected rather than assigned speculative edges.
 
 ## Important distinctions preserved
 
@@ -83,7 +83,7 @@ No direct production integration is asserted between eClaimLink, Shafafiya, Riay
 - 40 entities
 - 27 infrastructure/platform assets
 - 35 infrastructure sources
-- 16 entity relationship records
+- 17 entity relationship records
 - 39 infrastructure relationship records
 - 67 functional taxonomy records
 
