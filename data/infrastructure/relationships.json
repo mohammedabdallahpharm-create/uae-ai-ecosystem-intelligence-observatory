@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "infrastructure_relationship",
+  "note": "Only relationships supported by the cited source are rendered. No edge is inferred from thematic similarity.",
+  "records": [
+    {
+      "id": "infra-rel-001",
+      "source_node_id": "infrastructure:riayati-numr",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "documented_health_data_integration",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP describes Riayati as connected with Malaffi. This records the stated integration, not universal access to every record or data type.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/about-numr"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-002",
+      "source_node_id": "infrastructure:riayati-numr",
+      "target_node_id": "infrastructure:nabidh",
+      "relationship_type": "documented_health_data_integration",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP describes Riayati as connected with NABIDH. This does not establish identical coverage or unrestricted cross-emirate access.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/about-numr"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-003",
+      "source_node_id": "infrastructure:riayati-eclaims",
+      "target_node_id": "infrastructure:riayati-numr",
+      "relationship_type": "platform_relationship",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "MoHAP presents the e-Claims Post Office as part of the Riayati platform. The exchange functions do not by themselves prove automated adjudication or payment settlement.",
+      "sources": [
+        {
+          "url": "https://mohap.gov.ae/en/riayati/e-claims-post-office"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-004",
+      "source_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "integrated_ai_capability",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports that the AI-powered physician assistant is integrated into Malaffi and available to physicians in Abu Dhabi. It is decision support, not autonomous clinical decision-making.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-005",
+      "source_node_id": "entity:core42",
+      "target_node_id": "infrastructure:core42-sovereign-ai-cloud-mou",
+      "relationship_type": "announced_infrastructure_initiative",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "Core42 is a named party to the announced sovereign AI cloud MoU with the Cyber Security Council. The announcement is not proof of commissioned capacity.",
+      "sources": [
+        {
+          "url": "https://www.core42.ai/resources/news/core42-and-csc-sign-mou-to-advance-signature-sovereign-ai-cloud-in-the-uae"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-006",
+      "source_node_id": "entity:eand",
+      "target_node_id": "infrastructure:eand-core42-sovereign-ai-compute",
+      "relationship_type": "announced_infrastructure_initiative",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "e& UAE is a named party to the announced sovereign AI compute initiative with Core42. Deployment and healthcare workload adoption remain unverified.",
+      "sources": [
+        {
+          "url": "https://www.eand.com/en/news/20-07-26-eand-uae-core42-sovereign-ai-infrastructure.html"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-007",
+      "source_node_id": "entity:microsoft",
+      "target_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "relationship_type": "hosting_infrastructure",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports the Malaffi AI physician assistant is hosted on Microsoft Azure infrastructure in the UAE. This is a hosting relationship for the reported assistant, not a claim that all Malaffi data is hosted there.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-008",
+      "source_node_id": "entity:du",
+      "target_node_id": "infrastructure:du-national-hyperai",
+      "relationship_type": "operates_platform",
+      "evidence_status": "verified",
+      "confidence": "medium",
+      "evidence_note": "du states that it launched National HyperAI through du Tech and that the platform is available immediately. This is an operator-reported launch/availability claim; independent production usage has not been verified.",
+      "sources": [
+        {
+          "url": "https://www.du.ae/about/media-centre/newsdetail/du-launches-national-hyperai-to-power-sovereign-ai"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-009",
+      "source_node_id": "infrastructure:du-national-hyperai",
+      "target_node_id": "infrastructure:du-national-hypercloud",
+      "relationship_type": "built_on_cloud_platform",
+      "evidence_status": "verified",
+      "confidence": "medium",
+      "evidence_note": "du states that National HyperAI is built directly on its National Hypercloud. The edge records the architecture described by the operator, not independent technical validation.",
+      "sources": [
+        {
+          "url": "https://www.du.ae/about/media-centre/newsdetail/du-launches-national-hyperai-to-power-sovereign-ai"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-010",
+      "source_node_id": "entity:du",
+      "target_node_id": "infrastructure:du-data-centre-footprint",
+      "relationship_type": "owns_and_operates",
+      "evidence_status": "verified",
+      "confidence": "medium",
+      "evidence_note": "du states that it owns and operates the underlying digital stack across five live UAE data centres. The facilities are represented as one aggregate portfolio because individual site names were not included in the announcement.",
+      "sources": [
+        {
+          "url": "https://www.du.ae/about/media-centre/newsdetail/du-launches-national-hyperai-to-power-sovereign-ai"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-011",
+      "source_node_id": "entity:khazna",
+      "target_node_id": "infrastructure:khazna-uae-data-centre-portfolio",
+      "relationship_type": "operates_portfolio",
+      "evidence_status": "verified",
+      "confidence": "medium",
+      "evidence_note": "Khazna's official website describes its data-centre design, build and operations business and reports 30 live data centres, six ongoing projects and 673 MW portfolio capacity. These remain operator-reported portfolio figures.",
+      "sources": [
+        {
+          "url": "https://khaznadatacenters.com/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-01",
+      "source_node_id": "entity:g42",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names G42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-02",
+      "source_node_id": "entity:inception",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Inception42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-03",
+      "source_node_id": "entity:presight",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Presight in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-04",
+      "source_node_id": "entity:core42",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Core42 in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-05",
+      "source_node_id": "entity:eand",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Etisalat (e&) in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-06",
+      "source_node_id": "entity:du",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names du in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-07",
+      "source_node_id": "entity:moro-hub",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Moro Hub in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-08",
+      "source_node_id": "entity:microsoft",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Microsoft in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-09",
+      "source_node_id": "entity:ibm",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names IBM in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-10",
+      "source_node_id": "entity:oracle",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Oracle in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-11",
+      "source_node_id": "entity:google",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Google in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-12",
+      "source_node_id": "entity:aws",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Amazon Web Services in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-13",
+      "source_node_id": "entity:cohere",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Cohere in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-14",
+      "source_node_id": "entity:saal",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names SAAL in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-15",
+      "source_node_id": "entity:open-innovation",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Open Innovation in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-16",
+      "source_node_id": "entity:arabic-ai",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names Arabic.AI in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-fedai-17",
+      "source_node_id": "entity:edc",
+      "target_node_id": "infrastructure:fedai",
+      "relationship_type": "first_cohort_partner",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The UAE Government's 27 November 2026 announcement names EDC in the first 17-partner FedAI cohort. This edge records cohort membership only; it does not establish an assigned technical role, contract, deployment, or operational integration.",
+      "sources": [
+        {
+          "url": "https://www.protocol.dubai.ae/en/media-listing/news-events/in-the-presence-of-hamdan-bin-mohammed-the-uae-government-announces-the-first-cohort-of-partners-in-the-national-agentic-ai-technology-ecosystem-fedai/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-029",
+      "source_node_id": "entity:department-of-health-abu-dhabi",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "regulates",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH identifies itself as the healthcare-sector regulator in Abu Dhabi and describes Malaffi as a key strategic initiative of the department. ADHDS, not DoH, is identified as the platform operator.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/about"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-030",
+      "source_node_id": "entity:abu-dhabi-health-data-services",
+      "target_node_id": "infrastructure:malaffi",
+      "relationship_type": "operates_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "DoH identifies ADHDS as the operator of Malaffi. This records the platform operating role and does not imply ownership of all exchanged health data.",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-031",
+      "source_node_id": "entity:m42",
+      "target_node_id": "infrastructure:ossi",
+      "relationship_type": "develops_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "M42 announced Ossi as its next-generation multi-agent AI Clinical Platform and reported activation across seven facilities in the UAE and Bahrain.",
+      "sources": [
+        {
+          "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-032",
+      "source_node_id": "entity:microsoft",
+      "target_node_id": "infrastructure:ossi",
+      "relationship_type": "hosting_infrastructure",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "M42 states that Ossi is built on and powered by Microsoft Azure cloud and AI infrastructure. This is a platform-level hosting/technology dependency, not evidence that all M42 health data is hosted on Azure.",
+      "sources": [
+        {
+          "url": "https://m42.ae/media-resources/news/m42-launches-ossi-in-abu-dhabi-future-health-the-ai-platform-transforming-clinician-patient-connections/"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-033",
+      "source_node_id": "infrastructure:ossi",
+      "target_node_id": "infrastructure:malaffi-ai-physician-assistant",
+      "relationship_type": "powers_platform",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "WAM reports that the AI-powered physician assistant integrated into Malaffi is powered by Ossi. This connects the named Ossi platform to the specific Malaffi assistant use case, not to all Malaffi functions.",
+      "sources": [
+        {
+          "url": "https://www.wam.ae/en/article/c36osyl-department-health-abu-dhabi-integrates-physician"
+        }
+      ]
+    },
+    {
+      "id": "infra-rel-034",
+      "source_node_id": "entity:dubai-health-authority",
+      "target_node_id": "infrastructure:eclaimlink",
+      "relationship_type": "platform_relationship",
+      "evidence_status": "verified",
+      "confidence": "high",
+      "evidence_note": "The eClaimLink About Us page identifies the platform as the eClaim project of DHA. The relationship records the platform's institutional association with DHA; it does not imply that DHA itself adjudicates every payer claim.",
+      "sources": [
+        {
+          "url": "https://www.eclaimlink.ae/about.aspx/default.aspx"
+        }
+      ]
+    }
+  ]
+}
