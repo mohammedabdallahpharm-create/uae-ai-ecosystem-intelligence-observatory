@@ -188,7 +188,7 @@
       "id": "rel-015",
       "source_entity_id": "m42",
       "target_record_id": "abu-dhabi-health-data-services",
-      "relationship_type": "group_company_of",
+      "relationship_type": "has_group_company",
       "evidence_note": "M42 identifies Abu Dhabi Health Data Services (ADHDS) as one of its companies and as the operator of Malaffi. This records group affiliation without inferring a specific ownership percentage.",
       "evidence_status": "verified",
       "sources": [
