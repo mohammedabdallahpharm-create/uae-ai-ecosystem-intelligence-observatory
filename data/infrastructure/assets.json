@@ -793,6 +793,58 @@
       "last_verified_at": "2026-12-07",
       "confidence": "high",
       "notes": "DoH Circular 2024/180 addresses providers, health insurance companies and TPAs licensed by DoH and updates the SPC. The published contract template itself defines the agreement between an insurance company and a provider; do not infer that every TPA is a contracting party to every provider agreement."
+    },
+    {
+      "id": "stargate-uae",
+      "name": "Stargate UAE AI Infrastructure Cluster",
+      "layer_id": "cloud-compute-data",
+      "asset_type": "large_scale_ai_compute_cluster",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "ai_infrastructure",
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "large-scale AI compute infrastructure cluster announced for the UAE",
+        "multi-partner infrastructure initiative"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "abudhabi-stargate-uae",
+        "openai-stargate-uae"
+      ],
+      "last_verified_at": "2026-12-07",
+      "confidence": "high",
+      "notes": "The official announcement identifies the cluster and named partners. This record captures the announced project, not proof that the full planned capacity is commissioned or operational."
+    },
+    {
+      "id": "falcon-perception",
+      "name": "Falcon Perception",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "multimodal_ai_model",
+      "operator_entity_id": "tii",
+      "sector_scope": [
+        "ai_research",
+        "cross_sector"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "announced",
+      "capabilities": [
+        "AI model announced by the Technology Innovation Institute for understanding the physical world"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "tii-falcon-perception"
+      ],
+      "last_verified_at": "2026-12-07",
+      "confidence": "high",
+      "notes": "TII's launch announcement supports the model's existence and intended capability; no commercial deployment or downstream production integration is inferred."
     }
   ]
 }
