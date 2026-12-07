@@ -489,10 +489,16 @@
       "relationship_type": "provides_data_exchange_service",
       "evidence_status": "verified",
       "confidence": "high",
-      "evidence_note": "DoH describes Shafafiya Post Office as the data-exchange software system and states that DoH provides web services for healthcare partners to exchange information securely. This records the service role; it does not imply that every insurer, TPA, or provider has the same transaction scope.",
+      "evidence_note": "DoH describes Shafafiya Post Office as the data-exchange software system and states that DoH provides web services for healthcare partners to exchange information securely. This records the service role; it does not imply that every insurer, TPA, or provider has the same transaction scope. Shafafiya's transaction-pair rule further specifies that if a TPA receives a provider's ClaimSubmission, that same TPA (not the insurer) must send the RemittanceAdvice to the provider. This is a documented workflow rule; the current graph does not yet model individual provider, insurer, or TPA participants.",
       "sources": [
         {
           "url": "https://www.doh.gov.ae/en/Shafafiya"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-sender-id"
+        },
+        {
+          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-receiver-id"
         }
       ]
     },
@@ -508,37 +514,6 @@
         {
           "url": "https://www.doh.gov.ae/en/Shafafiya"
         },
-        {
-          "url": "https://www.doh.gov.ae/en/Shafafiya/standards/standards-policies"
-        }
-      ]
-    },
-    {
-      "id": "infra-rel-037",
-      "source_node_id": "infrastructure:shafafiya",
-      "target_node_id": "infrastructure:shafafiya",
-      "relationship_type": "specifies_provider_tpa_transaction_sequence",
-      "evidence_status": "verified",
-      "confidence": "high",
-      "evidence_note": "Shafafiya's transaction-pair rule specifies that when a TPA receives a ClaimSubmission from a provider, that same TPA (not the insurer) must send the RemittanceAdvice to the provider. Self-loop used to attach the workflow rule to the platform asset because the registry currently has no generic Provider, Insurer, or TPA participant entities. This is a schema limitation, not a claim that Shafafiya transacts with itself.",
-      "sources": [
-        {
-          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-sender-id"
-        },
-        {
-          "url": "https://www.doh.gov.ae/en/shafafiya/dictionary/type/header-receiver-id"
-        }
-      ]
-    },
-    {
-      "id": "infra-rel-038",
-      "source_node_id": "infrastructure:shafafiya",
-      "target_node_id": "infrastructure:shafafiya",
-      "relationship_type": "defines_transaction_exchange_policies",
-      "evidence_status": "verified",
-      "confidence": "high",
-      "evidence_note": "DoH publishes operational policies for Shafafiya services, including transaction retrieval and submission constraints. Self-loop attaches the policy relationship to the platform because generic participant nodes are not currently represented. The policies should not be interpreted as a list of all active connected entities.",
-      "sources": [
         {
           "url": "https://www.doh.gov.ae/en/Shafafiya/standards/standards-policies"
         }
