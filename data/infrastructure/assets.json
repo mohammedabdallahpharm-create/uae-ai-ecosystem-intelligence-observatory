@@ -224,7 +224,7 @@
       "name": "Aani",
       "layer_id": "payments-financial-markets",
       "asset_type": "instant_payment_platform",
-      "operator_entity_id": null,
+      "operator_entity_id": "al-etihad-payments",
       "sector_scope": [
         "financial_services"
       ],
@@ -252,7 +252,7 @@
       "name": "UAE Funds Transfer System (UAEFTS)",
       "layer_id": "payments-financial-markets",
       "asset_type": "real_time_gross_settlement_system",
-      "operator_entity_id": null,
+      "operator_entity_id": "central-bank-uae",
       "sector_scope": [
         "financial_services"
       ],
@@ -762,6 +762,37 @@
         "Department of Health — Abu Dhabi",
         "Dubai Health Authority"
       ]
+    },
+    {
+      "id": "abu-dhabi-standard-provider-contract",
+      "name": "Abu Dhabi Standard Provider Contract (SPC)",
+      "layer_id": "health-insurance-transactions",
+      "asset_type": "standard_provider_contract_framework",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Abu Dhabi"
+      ],
+      "operational_status": "regulatory_framework",
+      "capabilities": [
+        "standard contractual framework between health insurance companies and healthcare providers",
+        "defines payment and service obligations under the agreement",
+        "updated contract effective for services rendered from 1 January 2025"
+      ],
+      "standards": [
+        "DoH Standard Provider Contract; Circular 2024/180"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "doh-circular-2024-180",
+        "doh-standard-provider-contract"
+      ],
+      "last_verified_at": "2026-12-07",
+      "confidence": "high",
+      "notes": "DoH Circular 2024/180 addresses providers, health insurance companies and TPAs licensed by DoH and updates the SPC. The published contract template itself defines the agreement between an insurance company and a provider; do not infer that every TPA is a contracting party to every provider agreement."
     }
   ]
 }
