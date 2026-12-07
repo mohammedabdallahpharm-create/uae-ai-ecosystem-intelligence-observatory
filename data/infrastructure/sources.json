@@ -278,6 +278,24 @@
       "source_type": "official_company",
       "supports": "ADHDS's establishment as a public-private partnership with DoH to build and operate Malaffi, and its digital health role within M42.",
       "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-circular-2024-180",
+      "url": "https://www.doh.gov.ae/-/media/B09991ACED644F189592A95C9D7785F1.ashx",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Circular No. 2024/180 — Update of Standard Provider Contract",
+      "source_type": "official_regulator",
+      "supports": "DoH updated the Standard Provider Contract and stated that the updated contract applies to services rendered from 1 January 2025; the circular is addressed to providers, health insurance companies and DoH-licensed TPAs.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "doh-standard-provider-contract",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Circulars/2024/180--2024.ashx",
+      "publisher": "Department of Health — Abu Dhabi",
+      "title": "Standard Provider Contract",
+      "source_type": "official_regulator",
+      "supports": "The published template defines the agreement between an insurance company and a healthcare provider, including the provider's payment terms and obligations; it does not establish that every TPA is a party to every provider contract.",
+      "accessed_on": "2026-12-07"
     }
   ]
 }
