@@ -183,6 +183,32 @@
           "url": "https://www.mgx.ae/our-portfolio"
         }
       ]
+    },
+    {
+      "id": "rel-015",
+      "source_entity_id": "m42",
+      "target_record_id": "abu-dhabi-health-data-services",
+      "relationship_type": "group_company_of",
+      "evidence_note": "M42 identifies Abu Dhabi Health Data Services (ADHDS) as one of its companies and as the operator of Malaffi. This records group affiliation without inferring a specific ownership percentage.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://m42.ae/who-we-are/about-m42/"
+        }
+      ]
+    },
+    {
+      "id": "rel-016",
+      "source_entity_id": "department-of-health-abu-dhabi",
+      "target_record_id": "abu-dhabi-health-data-services",
+      "relationship_type": "public_private_partnership",
+      "evidence_note": "DoH describes ADHDS as established as a public-private partnership with the department to build and operate Malaffi.",
+      "evidence_status": "verified",
+      "sources": [
+        {
+          "url": "https://www.doh.gov.ae/en/featured/malaffi.aspx"
+        }
+      ]
     }
   ]
 }
