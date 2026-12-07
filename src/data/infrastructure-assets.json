@@ -684,6 +684,84 @@
       "last_verified_at": "2026-12-01",
       "confidence": "high",
       "notes": "The 27 November 2026 government announcement confirms FedAI's launch and describes its intended/shared platform capabilities. The platform is classified as announced, not as proof that all capabilities are commissioned or that partner-specific solutions are in production. The 50% Agentic AI target is a government ambition, not an achieved deployment metric."
+    },
+    {
+      "id": "eclaimlink",
+      "name": "eClaimLink / Dubai Health Post Office",
+      "layer_id": "health-insurance-transactions",
+      "asset_type": "emirate_health_insurance_transaction_exchange",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "healthcare",
+        "health_insurance"
+      ],
+      "emirate_scope": [
+        "Dubai"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "electronic claims exchange",
+        "eEligibility",
+        "eAuthorisation",
+        "ePrescription",
+        "eReferral",
+        "standardised healthcare data sets and coding lists",
+        "payer-provider clinical and financial information exchange"
+      ],
+      "standards": [
+        "DHA-mandated eClaimLink standard data sets and coding lists"
+      ],
+      "integration_ids": [],
+      "source_ids": [
+        "eclaimlink-about",
+        "eclaimlink-portal-updates",
+        "dha-eclaimlink-investment-guide"
+      ],
+      "last_verified_at": "2026-12-07",
+      "confidence": "high",
+      "notes": "DHA describes eClaimLink as its eClaim project and the Dubai Health Investment Guide describes the Dubai Health Post Office workflow. The portal displayed current standard-data updates on 7 December 2026. Do not equate transaction exchange or remittance advice with proof of direct bank settlement, automated adjudication, or autonomous claims decisions.",
+      "regulator_names": [
+        "Dubai Health Authority"
+      ]
+    },
+    {
+      "id": "ossi",
+      "name": "OSSI — M42 Multi-Agent AI Clinical Platform",
+      "layer_id": "ai-agentic-systems",
+      "asset_type": "multi_agent_ai_clinical_platform",
+      "operator_entity_id": null,
+      "sector_scope": [
+        "healthcare"
+      ],
+      "emirate_scope": [
+        "United Arab Emirates; selected M42 facilities in Bahrain also reported"
+      ],
+      "operational_status": "operational",
+      "capabilities": [
+        "ambient clinical scribing and draft documentation",
+        "health-record retrieval and summarisation",
+        "clinical question answering and information support",
+        "medical coding suggestions for review",
+        "integration with EMR systems through HL7, FHIR or custom APIs"
+      ],
+      "standards": [
+        "HL7",
+        "FHIR"
+      ],
+      "integration_ids": [
+        "malaffi-ai-physician-assistant"
+      ],
+      "source_ids": [
+        "m42-ossi-launch",
+        "m42-ossi-product"
+      ],
+      "last_verified_at": "2026-12-07",
+      "confidence": "high",
+      "notes": "M42 announced Ossi on 22 October 2026 and reported activation across seven facilities in the UAE and Bahrain. The platform is multi-agent, but this does not establish autonomous clinical decision-making. M42 states that clinicians review and approve generated documentation before it enters the EMR; coding outputs are suggestions for appropriate teams.",
+      "regulator_names": [
+        "Department of Health — Abu Dhabi",
+        "Dubai Health Authority"
+      ]
     }
   ]
 }
