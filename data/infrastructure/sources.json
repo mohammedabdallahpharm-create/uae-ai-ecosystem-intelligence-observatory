@@ -296,6 +296,33 @@
       "source_type": "official_regulator",
       "supports": "The published template defines the agreement between an insurance company and a healthcare provider, including the provider's payment terms and obligations; it does not establish that every TPA is a party to every provider contract.",
       "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "abudhabi-stargate-uae",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/",
+      "publisher": "Abu Dhabi Media Office",
+      "title": "Global Tech Alliance Launches Stargate UAE",
+      "source_type": "official_government",
+      "supports": "Announcement of the Stargate UAE AI infrastructure cluster and named alliance participants, including G42 and international technology partners.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "openai-stargate-uae",
+      "url": "https://openai.com/index/introducing-stargate-uae/",
+      "publisher": "OpenAI",
+      "title": "Introducing Stargate UAE",
+      "source_type": "official_company",
+      "supports": "OpenAI's announcement of its Stargate UAE partnership and the announced UAE AI infrastructure initiative.",
+      "accessed_on": "2026-12-07"
+    },
+    {
+      "id": "tii-falcon-perception",
+      "url": "https://www.mediaoffice.abudhabi/en/technology/technology-innovation-institute-launches-falcon-perception-enabling-machines-to-understand-physical-world-with-greater-efficiency-than-larger-models/",
+      "publisher": "Abu Dhabi Media Office",
+      "title": "Technology Innovation Institute Launches Falcon Perception",
+      "source_type": "official_government",
+      "supports": "TII's announcement of Falcon Perception and its intended machine perception capabilities.",
+      "accessed_on": "2026-12-07"
     }
   ]
 }
