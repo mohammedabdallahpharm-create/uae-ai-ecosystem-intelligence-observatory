@@ -41,13 +41,16 @@ Every factual record should be traceable to a source. We distinguish verified ev
 
 The v0.1 baseline is a historical first research cut, not a complete census of the UAE AI ecosystem. Known gaps include operational commissioning evidence, production adoption, procurement, partner-role detail, and geographic coverage across all emirates.
 
-## Latest audited registry snapshot — 1 December 2026
+## Latest audited registry snapshot — 7 December 2026
 
-- 37 entity records (including four healthcare-sector regulators/operators added in the 7 December expansion)
-- 24 infrastructure/platform assets, including eClaimLink and Ossi
+- 40 entity records
+- 27 infrastructure/platform assets
 - 16 entity-to-record relationships
-- 34 entity-to-infrastructure or infrastructure-to-infrastructure relationships, including 17 verified FedAI first-cohort membership links
-- 30 infrastructure source records
+- 39 entity-to-infrastructure or infrastructure-to-infrastructure relationships
+- 35 infrastructure source records
+- 67 functional taxonomy records
+
+All 39 infrastructure relationship endpoints and all 16 entity-relationship endpoints resolve to registered entities or assets. Two entities remain unconnected because no sufficiently specific relationship is documented yet.
 
 See [the national AI infrastructure and relationship audit](docs/national-ai-infrastructure-audit-2026-12-01.md) and [the healthcare and agentic infrastructure expansion](docs/healthcare-agentic-map-expansion-2026-12-07.md) for scope, evidence limits, corrections and remaining gaps. These counts describe the current research registry, not a complete census of the UAE ecosystem.
 
