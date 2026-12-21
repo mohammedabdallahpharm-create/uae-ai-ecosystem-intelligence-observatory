@@ -15,6 +15,19 @@ The application provides:
 - **Cross-Radar Intelligence:** impact hypotheses linked to signals, clearly distinguished from established facts.
 - **English / Arabic interface:** language toggle with RTL layout.
 
+## What this project demonstrates
+
+This observatory is the flagship research artefact in an evolving portfolio on agentic systems and intelligence design. It demonstrates several capabilities relevant to AI product and systems teams:
+
+- **Decomposition:** breaking a broad ecosystem question into bounded research lenses.
+- **Structured context:** maintaining entities, signals, relationships, sources and hypotheses as linked records.
+- **Orchestration-ready workflow design:** defining how discovery, evidence capture, validation, synthesis and monitoring can be separated into coordinated stages.
+- **Traceability:** preserving source provenance and the evidence behind each material relationship.
+- **Observability:** exposing missing links, uncertain claims, validation questions and changes in the evidence base.
+- **Human oversight:** keeping interpretation and consequential decisions reviewable rather than presenting machine-generated hypotheses as established facts.
+
+**Important scope boundary:** the current application is an evidence-led research observatory. It is not itself a production multi-agent runtime, and it does not claim that autonomous agents are deployed to perform these research stages. Agent orchestration is a design direction being explored through the wider portfolio.
+
 ## Research architecture
 
 Seven research radars organize the evidence:
